@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 2,
+  "serial": 3,
   "addons": [
     {
       "id": "techo5-plex",
@@ -93,6 +93,72 @@
             "sha256": "4123dcf33c9da95bd2071e173839f1aed4115396632fc7dc922e522c4addb6cf",
             "size": 415
           }
+        }
+      ]
+    },
+    {
+      "id": "techo5-netbird",
+      "name": "NetBird",
+      "author": "tioan",
+      "summary": "Puts the device on your NetBird mesh, with NetBird's own client, so you reach it from anywhere on your network.",
+      "repo": "https://github.com/tioan/techo5-netbird",
+      "page": "https://github.com/tioan/techo5-netbird#readme",
+      "versions": [
+        {
+          "version": "0.2.1",
+          "requires": [
+            "files"
+          ],
+          "min_techo5": {
+            "show": "v1.6.53",
+            "spot": "v1.4.53"
+          },
+          "boards": [
+            "cronos",
+            "checkers",
+            "crown",
+            "athena",
+            "rook"
+          ],
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/tioan/techo5-netbird/releases/download/v0.2.1/techo5-netbird-arm",
+              "sha256": "2b4bc58656a51687bcd4f449632bfa784dd7fa2e93b9236e6b6c4f3ffb8260f4",
+              "size": 6553762
+            },
+            "arm64": {
+              "url": "https://github.com/tioan/techo5-netbird/releases/download/v0.2.1/techo5-netbird-arm64",
+              "sha256": "fdf9a2919b0b0f74f2fa6bc8ef8da260b66b9efe13a91690860c6916a5d5298d",
+              "size": 6226082
+            }
+          },
+          "files": {
+            "arm": [
+              {
+                "name": "netbird.tar.gz",
+                "url": "https://github.com/netbirdio/netbird/releases/download/v0.83.2/netbird_0.83.2_linux_arm64.tar.gz",
+                "sha256": "856eece869b6e2808760cc0e3f30d8f9d639728e5c1c5410a8895de28d7244e0",
+                "size": 14731206
+              }
+            ],
+            "arm64": [
+              {
+                "name": "netbird.tar.gz",
+                "url": "https://github.com/netbirdio/netbird/releases/download/v0.83.2/netbird_0.83.2_linux_arm64.tar.gz",
+                "sha256": "856eece869b6e2808760cc0e3f30d8f9d639728e5c1c5410a8895de28d7244e0",
+                "size": 14731206
+              }
+            ]
+          },
+          "manifest": {
+            "url": "https://github.com/tioan/techo5-netbird/releases/download/v0.2.1/addon.json",
+            "sha256": "d547a0501fefcba2b973a60a3aed4558ab1a7a6a89a2ce5a5d9254dc70a92288",
+            "size": 185
+          },
+          "ports": [],
+          "root": true,
+          "memory_mb": 120,
+          "disk_mb": 64
         }
       ]
     }
