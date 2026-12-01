@@ -22,6 +22,7 @@ Usage: check-pins.py CATALOG MKCATALOG WORKDIR
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 import urllib.request
@@ -29,14 +30,24 @@ import urllib.request
 # The catalog format this script reads, and the features a version may require whose pins it checks.
 FORMAT = 2
 KNOWN = {"files", "api1", "screen1", "voice1", "hold1"}
+SAFE_NAME = re.compile(r"[A-Za-z0-9._-]+")
+
+
+def safe_name(value):
+    return isinstance(value, str) and SAFE_NAME.fullmatch(value) is not None and value not in (".", "..")
 
 
 def fetch(url, size, path):
     """Download url to path, reading at most one byte more than size; return (sha256, bytes read)."""
+    if not isinstance(url, str) or not url.startswith("https://"):
+        raise ValueError("not https")
     h = hashlib.sha256()
     n = 0
     req = urllib.request.Request(url, headers={"User-Agent": "techo5-addons-check"})
     with urllib.request.urlopen(req, timeout=120) as r, open(path, "wb") as f:
+        final = r.geturl() if hasattr(r, "geturl") else url
+        if isinstance(final, str) and not final.startswith("https://"):
+            raise ValueError("not https")
         while n <= size:
             chunk = r.read(min(1 << 16, size + 1 - n))
             if not chunk:
@@ -74,11 +85,19 @@ def main():
     if c.get("format") != FORMAT:
         sys.exit(f"{catalog} is format {c.get('format')}, and this script reads format {FORMAT}")
     for a in c.get("addons", []):
+        aid = a.get("id")
+        if not safe_name(aid):
+            problems.append(f"addon id {aid!r}: invalid characters")
+            continue
         if a.get("withdrawn"):
-            print(f"skip {a['id']}: withdrawn")
+            print(f"skip {aid}: withdrawn")
             continue
         for v in a.get("versions", []):
-            what = f"{a['id']} {v['version']}"
+            ver = v.get("version")
+            what = f"{aid} {ver}"
+            if not safe_name(ver):
+                problems.append(f"{aid}: invalid version {ver!r}")
+                continue
             if v.get("withdrawn"):
                 print(f"skip {what}: withdrawn")
                 continue
@@ -87,19 +106,25 @@ def main():
                 problems.append(f"{what}: requires {', '.join(unknown)}, whose pins this script does not know how to check")
                 continue
             for arch, pin in sorted(v.get("binaries", {}).items()):
-                path = os.path.join(work, f"{a['id']}-{v['version']}-{arch}")
+                if not safe_name(arch):
+                    problems.append(f"{what}: invalid arch {arch!r}")
+                    continue
+                path = os.path.join(work, f"{aid}-{ver}-{arch}")
                 problems += check(pin, path, f"{what} {arch}")
             for arch, files in sorted((v.get("files") or {}).items()):
+                if not safe_name(arch):
+                    problems.append(f"{what}: invalid arch {arch!r} in files")
+                    continue
                 for i, pin in enumerate(files or []):
                     # Saved under a name of this script's, not the entry's: a name in a pull request
                     # not yet reviewed could be a path out of the work folder.
-                    path = os.path.join(work, f"{a['id']}-{v['version']}-{arch}-file{i}")
+                    path = os.path.join(work, f"{aid}-{ver}-{arch}-file{i}")
                     problems += check(pin, path, f"{what} {arch} extra file {pin.get('name')!r}")
             pin = v.get("manifest")
             if not pin:
                 print(f"note {what}: pins no manifest, so devices list it without offering to install it")
                 continue
-            path = os.path.join(work, f"{a['id']}-{v['version']}-addon.json")
+            path = os.path.join(work, f"{aid}-{ver}-addon.json")
             got = check(pin, path, f"{what} addon.json")
             problems += got
             if got:
