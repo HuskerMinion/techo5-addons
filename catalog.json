@@ -227,6 +227,73 @@
             "binary_sensor.asking",
             "binary_sensor.paused"
           ]
+        },
+        {
+          "version": "0.4.0",
+          "min_techo5": {
+            "show": "v1.6.57"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-plex/releases/download/v0.4.0/techo5-plex-arm",
+              "sha256": "c94fb4de2483e7c53e177a6f26ebae074991df8051e88e7693cb6f65694a1be3",
+              "size": 10420384
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-plex/releases/download/v0.4.0/techo5-plex-arm64",
+              "sha256": "e8f3b92e8e093a6bb014c1f174336d24a256af3daeb710c6ad01fbca6e4497f1",
+              "size": 10027168
+            }
+          },
+          "ports": [
+            {
+              "proto": "tcp",
+              "port": 32500,
+              "why": "Plex apps control the player"
+            },
+            {
+              "proto": "tcp",
+              "port": 32501,
+              "why": "its link page"
+            },
+            {
+              "proto": "udp",
+              "from": 32410,
+              "to": 32414,
+              "why": "Plex finds players"
+            }
+          ],
+          "root": false,
+          "memory_mb": 40,
+          "disk_mb": 12,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-plex/releases/download/v0.4.0/addon.json",
+            "sha256": "2bb01fef2bfc005ba90c979d3f55342ae2eca538199e322436edc8bb75e57226",
+            "size": 1405
+          },
+          "requires": [
+            "api1"
+          ],
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "media",
+            "entities"
+          ],
+          "commands": [
+            "play",
+            "play_episode",
+            "pause",
+            "resume",
+            "stop",
+            "next_episode",
+            "restart",
+            "choose"
+          ],
+          "entities": [
+            "binary_sensor.asking",
+            "binary_sensor.paused"
+          ]
         }
       ]
     },
