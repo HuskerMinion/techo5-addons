@@ -440,10 +440,6 @@
             "show": "v1.6.59",
             "spot": "v1.4.59"
           },
-          "boards": [
-            "athena",
-            "rook"
-          ],
           "binaries": {
             "arm": {
               "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.0/techo5-browser-arm",
