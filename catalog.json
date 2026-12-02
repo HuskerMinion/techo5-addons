@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 5,
+  "serial": 6,
   "addons": [
     {
       "id": "techo5-plex",
@@ -227,6 +227,75 @@
             "binary_sensor.asking",
             "binary_sensor.paused"
           ]
+        },
+        {
+          "version": "0.4.1",
+          "min_techo5": {
+            "show": "v1.6.57",
+            "spot": "v1.4.57",
+            "dot": "v1.0.84"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-plex/releases/download/v0.4.1/techo5-plex-arm",
+              "sha256": "1e19c0222ea6c0e51484e59f2c788cf42b0be854bfddb0dbc49438b19a7f1c32",
+              "size": 10420384
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-plex/releases/download/v0.4.1/techo5-plex-arm64",
+              "sha256": "a97806c2270ed289306c17d23c4d6a308b9f904608eb382756da5a19d8da1b77",
+              "size": 10027168
+            }
+          },
+          "ports": [
+            {
+              "proto": "tcp",
+              "port": 32500,
+              "why": "Plex apps control the player"
+            },
+            {
+              "proto": "tcp",
+              "port": 32501,
+              "why": "its link page"
+            },
+            {
+              "proto": "udp",
+              "from": 32410,
+              "to": 32414,
+              "why": "Plex finds players"
+            }
+          ],
+          "root": false,
+          "memory_mb": 40,
+          "disk_mb": 12,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-plex/releases/download/v0.4.1/addon.json",
+            "sha256": "7c101f97b8b053dec8c286bd7a9fb9e26a76bd5cefc3075ae5e325d505ded0a4",
+            "size": 1405
+          },
+          "requires": [
+            "api1"
+          ],
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "media",
+            "entities"
+          ],
+          "commands": [
+            "play",
+            "play_episode",
+            "pause",
+            "resume",
+            "stop",
+            "next_episode",
+            "restart",
+            "choose"
+          ],
+          "entities": [
+            "binary_sensor.asking",
+            "binary_sensor.paused"
+          ]
         }
       ]
     },
@@ -349,6 +418,68 @@
           "root": true,
           "memory_mb": 120,
           "disk_mb": 64
+        }
+      ]
+    },
+    {
+      "id": "techo5-browser",
+      "name": "Browser",
+      "author": "HuskerMinion",
+      "summary": "Runs a real browser (Chromium) full screen on the device: YouTube's TV app, and up to five pages of your own.",
+      "repo": "https://github.com/HuskerMinion/techo5-browser",
+      "page": "https://github.com/HuskerMinion/techo5-browser#readme",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "requires": [
+            "api1",
+            "screen1",
+            "panel1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.59",
+            "spot": "v1.4.59"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.0/techo5-browser-arm",
+              "sha256": "63fbee8e393423d7785b7c438981dd80a9e36c0d1bac9cd0de51e20666743357",
+              "size": 8192160
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.0/techo5-browser-arm64",
+              "sha256": "e299e388068eed7666ac0489a751c0937bf12b6edf7adb7616f09eab68e6cefb",
+              "size": 7667872
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 450,
+          "disk_mb": 750,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.0/addon.json",
+            "sha256": "641017562c5bc14b14080a6f2f2f790ccb716daa6378ea64a85a441f257ab52c",
+            "size": 2426
+          },
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "settings",
+            "entities",
+            "screen",
+            "panel"
+          ],
+          "commands": [
+            "youtube",
+            "open",
+            "back",
+            "close"
+          ],
+          "entities": [
+            "binary_sensor.showing",
+            "sensor.page"
+          ],
+          "icon": "mdi:web"
         }
       ]
     }
