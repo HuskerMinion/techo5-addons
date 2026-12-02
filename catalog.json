@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 6,
+  "serial": 7,
   "addons": [
     {
       "id": "techo5-plex",
@@ -459,6 +459,58 @@
           "manifest": {
             "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.0/addon.json",
             "sha256": "641017562c5bc14b14080a6f2f2f790ccb716daa6378ea64a85a441f257ab52c",
+            "size": 2426
+          },
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "settings",
+            "entities",
+            "screen",
+            "panel"
+          ],
+          "commands": [
+            "youtube",
+            "open",
+            "back",
+            "close"
+          ],
+          "entities": [
+            "binary_sensor.showing",
+            "sensor.page"
+          ],
+          "icon": "mdi:web"
+        },
+        {
+          "version": "0.1.1",
+          "requires": [
+            "api1",
+            "screen1",
+            "panel1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.59",
+            "spot": "v1.4.59"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.1/techo5-browser-arm",
+              "sha256": "871e9d9ee80d84171ca6b2998a2f60105ee81fd35553058a1ddad70b5f9133b6",
+              "size": 8192160
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.1/techo5-browser-arm64",
+              "sha256": "9917e8318f4fcd003c90ea3d26d369aaff86b297dc02a702c4b1f2cad80ee744",
+              "size": 7667872
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 450,
+          "disk_mb": 750,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.1/addon.json",
+            "sha256": "e739ca31357ae96529b4606c1e68ad2bdb3aedfe82f1cb7d2f4e14cf37a26f47",
             "size": 2426
           },
           "api": 1,
