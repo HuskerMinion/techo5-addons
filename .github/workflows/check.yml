@@ -39,5 +39,8 @@ jobs:
       - name: Check the catalog, in both formats it is published as
         run: '"$RUNNER_TEMP/mkcatalog" -in catalog.json'
 
+      - name: Check docs/add-ons.md is what catalog.json gives
+        run: python3 tools/list-addons.py --check
+
       - name: Check every pinned file and manifest
         run: python3 tools/check-pins.py catalog.json "$RUNNER_TEMP/mkcatalog" "$RUNNER_TEMP/pins"
