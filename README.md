@@ -4,6 +4,9 @@ This repository is the source of [TECHO5](https://github.com/HuskerMinion/techo5
 [`catalog.json`](catalog.json): the list of add-ons that were looked over and can be installed from a
 device's setup page.
 
+**[Available add-ons](docs/add-ons.md)**: what the catalog offers now, with what each does and which
+devices it runs on.
+
 A device installs only what this catalog lists, and believes the catalog only with its signature. The
 maintainer signs it with TECHO5's release key and publishes it on TECHO5's
 [`addons` release](https://github.com/HuskerMinion/techo5/releases/tag/addons), which is where devices
@@ -286,7 +289,9 @@ downloads every pinned file (binaries, extra files and manifests) and checks its
 checks each pinned `addon.json` against its entry, its extra files' names among it. A catalog that uses
 a field or requires a feature TECHO5's `main` doesn't know yet fails there; `tools/check-pins.py`
 likewise fails on a feature whose downloads it hasn't been taught to check. A device too old to know a
-feature skips the versions that require it, and a format 1 device never sees them.
+feature skips the versions that require it, and a format 1 device never sees them. It also checks that
+[docs/add-ons.md](docs/add-ons.md) is what `catalog.json` gives: after changing the catalog, run
+`python3 tools/list-addons.py` and commit the page with it.
 
 To publish, run TECHO5's `tools/sign-catalog.ps1`, which publishes all four files (`catalog-v2.json`,
 `catalog.json` and their `.sig` files), on the computer that holds the release key, with this
