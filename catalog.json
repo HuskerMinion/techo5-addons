@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 10,
+  "serial": 11,
   "addons": [
     {
       "id": "techo5-plex",
@@ -636,6 +636,58 @@
             "sensor.page"
           ],
           "icon": "mdi:web"
+        },
+        {
+          "version": "0.1.4",
+          "requires": [
+            "api1",
+            "screen1",
+            "panel1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.59",
+            "spot": "v1.4.59"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.4/techo5-browser-arm",
+              "sha256": "603f86f8f54e44ca4a29586c48a43738ae05bb9f104099073c49311c8d3db121",
+              "size": 8323232
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.4/techo5-browser-arm64",
+              "sha256": "cd7ff9a4e52fd99e2c6fd5663b81b1e14cbea95238d3e69d20e801ca320015be",
+              "size": 7798944
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 450,
+          "disk_mb": 750,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.4/addon.json",
+            "sha256": "e6a31fde4dd8711377546394a3fb6f41bd0948892ae158e6d262e371cd475935",
+            "size": 2426
+          },
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "settings",
+            "entities",
+            "screen",
+            "panel"
+          ],
+          "commands": [
+            "youtube",
+            "open",
+            "back",
+            "close"
+          ],
+          "entities": [
+            "binary_sensor.showing",
+            "sensor.page"
+          ],
+          "icon": "mdi:web"
         }
       ]
     },
@@ -643,7 +695,7 @@
       "id": "techo5-games",
       "name": "Games (preview)",
       "author": "HuskerMinion",
-      "summary": "Plays old games full screen with RetroArch (Commodore 64, NES, Game Boy, Game Boy Advance, Nintendo 64) by touch, Bluetooth controller or keyboard. A preview.",
+      "summary": "Plays old games full screen with RetroArch (Commodore 64, NES, Game Boy, Game Boy Advance, Nintendo 64) by touch, Bluetooth controller or keyboard, from uploads or your network library. A preview.",
       "repo": "https://github.com/HuskerMinion/techo5-games",
       "page": "https://github.com/HuskerMinion/techo5-games#readme",
       "versions": [
@@ -723,6 +775,101 @@
             "entities",
             "screen",
             "panel"
+          ],
+          "commands": [
+            "open",
+            "back",
+            "close"
+          ],
+          "entities": [
+            "binary_sensor.showing"
+          ],
+          "icon": "mdi:gamepad-variant"
+        },
+        {
+          "version": "0.2.0",
+          "requires": [
+            "files",
+            "api1",
+            "screen1",
+            "panel1",
+            "tmp1",
+            "library1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.63"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-games/releases/download/v0.2.0/techo5-games-arm",
+              "sha256": "1f1ad6cf0348fc222cd994316b58ea2d50a7d9a5abe1ec6a9ca3cf7c0deeb34a",
+              "size": 11272352
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-games/releases/download/v0.2.0/techo5-games-arm64",
+              "sha256": "18a8df0b997b3c294ac4ea16db7cfa4ae7dee3d64f16799a3715b350ea603e26",
+              "size": 10879136
+            }
+          },
+          "files": {
+            "arm": [
+              {
+                "name": "vice_x64sc_libretro.so",
+                "url": "https://github.com/HuskerMinion/techo5-games/releases/download/v0.2.0/vice_x64sc_libretro.so",
+                "sha256": "25633617daec4a3b49c75d31499c39c0f1f64bfa7c00b53a3152f64bae43b616",
+                "size": 3690520
+              },
+              {
+                "name": "mupen64plus_next_libretro.so",
+                "url": "https://github.com/HuskerMinion/techo5-games/releases/download/v0.2.0/mupen64plus_next_libretro.so",
+                "sha256": "21366b537263701ceb7b35898385bb28a55407bcf925078a2aace193c217dfaf",
+                "size": 4354912
+              }
+            ],
+            "arm64": [
+              {
+                "name": "vice_x64sc_libretro.so",
+                "url": "https://github.com/HuskerMinion/techo5-games/releases/download/v0.2.0/vice_x64sc_libretro.so",
+                "sha256": "25633617daec4a3b49c75d31499c39c0f1f64bfa7c00b53a3152f64bae43b616",
+                "size": 3690520
+              },
+              {
+                "name": "mupen64plus_next_libretro.so",
+                "url": "https://github.com/HuskerMinion/techo5-games/releases/download/v0.2.0/mupen64plus_next_libretro.so",
+                "sha256": "21366b537263701ceb7b35898385bb28a55407bcf925078a2aace193c217dfaf",
+                "size": 4354912
+              }
+            ]
+          },
+          "ports": [
+            {
+              "proto": "tcp",
+              "port": 32520,
+              "why": "its page for adding games (uploads and your library), open only after Add games is tapped on the device"
+            }
+          ],
+          "root": false,
+          "memory_mb": 400,
+          "tmp_mb": 64,
+          "disk_mb": 600,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-games/releases/download/v0.2.0/addon.json",
+            "sha256": "9c4f06bd1d9d5e7bddea725ec47cec7d4bd65b42e6d41c8eeb58f0441319143e",
+            "size": 970
+          },
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "entities",
+            "screen",
+            "panel",
+            "library.read"
+          ],
+          "libraries": [
+            {
+              "id": "games",
+              "for": "Your games (C64, NES, Game Boy, GBA, N64), in any folders"
+            }
           ],
           "commands": [
             "open",
