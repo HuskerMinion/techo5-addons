@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 9,
+  "serial": 10,
   "addons": [
     {
       "id": "techo5-plex",
@@ -733,6 +733,53 @@
             "binary_sensor.showing"
           ],
           "icon": "mdi:gamepad-variant"
+        }
+      ]
+    },
+    {
+      "id": "techo5-turn-pulse",
+      "name": "Pulse",
+      "author": "HuskerMinion",
+      "summary": "A Turn screen and light ring look: a pulse that listens, thinks and replies. The sample for add-on looks.",
+      "repo": "https://github.com/HuskerMinion/techo5-turn-pulse",
+      "page": "https://github.com/HuskerMinion/techo5-turn-pulse#readme",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "requires": [
+            "api1",
+            "turn1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.63",
+            "spot": "v1.4.63",
+            "dot": "v1.0.90"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-turn-pulse/releases/download/v0.1.0/techo5-turn-pulse-arm",
+              "sha256": "9b181e1f2c34e7710b84d99f85d44e055d521396bd348c97267e5d82b753b6d5",
+              "size": 3801248
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-turn-pulse/releases/download/v0.1.0/techo5-turn-pulse-arm64",
+              "sha256": "1ed15b8e10458fd9b64c8aa8f6fa7900bf8a812f87da40d9a3abc08fe214cdbf",
+              "size": 3735712
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 16,
+          "disk_mb": 8,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-turn-pulse/releases/download/v0.1.0/addon.json",
+            "sha256": "a1811bdeadc2598e0f794710d33ce21302d77369114dba5a45e00aa7c667c1a4",
+            "size": 187
+          },
+          "api": 1,
+          "capabilities": [
+            "turn.style"
+          ]
         }
       ]
     }
