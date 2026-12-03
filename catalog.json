@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 8,
+  "serial": 9,
   "addons": [
     {
       "id": "techo5-plex",
@@ -584,6 +584,155 @@
             "sensor.page"
           ],
           "icon": "mdi:web"
+        },
+        {
+          "version": "0.1.3",
+          "requires": [
+            "api1",
+            "screen1",
+            "panel1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.59",
+            "spot": "v1.4.59"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.3/techo5-browser-arm",
+              "sha256": "4ab31c439e1a1df7dc729e8386e1895d3c0899366b37e62aa37ff1114ceb401a",
+              "size": 8323232
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.3/techo5-browser-arm64",
+              "sha256": "9cf66fedf0a84dbd73eafc394cdec70107591786f21f76be96274de0ceb910ce",
+              "size": 7798944
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 450,
+          "disk_mb": 750,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.3/addon.json",
+            "sha256": "26a9418be1867e1c3b4dfbb6108b12bef7967e90812685a5d440965c1f29b3d9",
+            "size": 2426
+          },
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "settings",
+            "entities",
+            "screen",
+            "panel"
+          ],
+          "commands": [
+            "youtube",
+            "open",
+            "back",
+            "close"
+          ],
+          "entities": [
+            "binary_sensor.showing",
+            "sensor.page"
+          ],
+          "icon": "mdi:web"
+        }
+      ]
+    },
+    {
+      "id": "techo5-games",
+      "name": "Games (preview)",
+      "author": "HuskerMinion",
+      "summary": "Plays old games full screen with RetroArch (Commodore 64, NES, Game Boy, Game Boy Advance, Nintendo 64) by touch, Bluetooth controller or keyboard. A preview.",
+      "repo": "https://github.com/HuskerMinion/techo5-games",
+      "page": "https://github.com/HuskerMinion/techo5-games#readme",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "requires": [
+            "files",
+            "api1",
+            "screen1",
+            "panel1",
+            "tmp1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.61"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-games/releases/download/v0.1.0/techo5-games-arm",
+              "sha256": "0b51c2e5097e0d7f9e19cb8fcdf0ded6cd3d47d0717634656f683bce64d81c95",
+              "size": 11272352
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-games/releases/download/v0.1.0/techo5-games-arm64",
+              "sha256": "efc087a7f4a3f8c1c3b9756ec5837eca5d4a136dd8ba9c7ed592003d8525d310",
+              "size": 10813600
+            }
+          },
+          "files": {
+            "arm": [
+              {
+                "name": "vice_x64sc_libretro.so",
+                "url": "https://github.com/HuskerMinion/techo5-games/releases/download/v0.1.0/vice_x64sc_libretro.so",
+                "sha256": "74529dd906756a329825b643ef442129186d94c5dece7de8652bb0c85857d5ea",
+                "size": 3690520
+              },
+              {
+                "name": "mupen64plus_next_libretro.so",
+                "url": "https://github.com/HuskerMinion/techo5-games/releases/download/v0.1.0/mupen64plus_next_libretro.so",
+                "sha256": "21366b537263701ceb7b35898385bb28a55407bcf925078a2aace193c217dfaf",
+                "size": 4354912
+              }
+            ],
+            "arm64": [
+              {
+                "name": "vice_x64sc_libretro.so",
+                "url": "https://github.com/HuskerMinion/techo5-games/releases/download/v0.1.0/vice_x64sc_libretro.so",
+                "sha256": "74529dd906756a329825b643ef442129186d94c5dece7de8652bb0c85857d5ea",
+                "size": 3690520
+              },
+              {
+                "name": "mupen64plus_next_libretro.so",
+                "url": "https://github.com/HuskerMinion/techo5-games/releases/download/v0.1.0/mupen64plus_next_libretro.so",
+                "sha256": "21366b537263701ceb7b35898385bb28a55407bcf925078a2aace193c217dfaf",
+                "size": 4354912
+              }
+            ]
+          },
+          "ports": [
+            {
+              "proto": "tcp",
+              "port": 32520,
+              "why": "its upload page, open only after Add games is tapped on the device"
+            }
+          ],
+          "root": false,
+          "memory_mb": 400,
+          "tmp_mb": 64,
+          "disk_mb": 600,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-games/releases/download/v0.1.0/addon.json",
+            "sha256": "3db1ed0010913f57cabdbd210009b76dba7c6476d862198c3a148d789af20590",
+            "size": 803
+          },
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "entities",
+            "screen",
+            "panel"
+          ],
+          "commands": [
+            "open",
+            "back",
+            "close"
+          ],
+          "entities": [
+            "binary_sensor.showing"
+          ],
+          "icon": "mdi:gamepad-variant"
         }
       ]
     }
