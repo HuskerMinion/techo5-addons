@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 11,
+  "serial": 12,
   "addons": [
     {
       "id": "techo5-plex",
@@ -926,6 +926,101 @@
           "api": 1,
           "capabilities": [
             "turn.style"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "techo5-hud",
+      "name": "HUD",
+      "author": "iconcomputing",
+      "summary": "A holographic look for the Turn screen: turning cyan rings, a scanning arc while it thinks, and a core that swells with the voice.",
+      "repo": "https://github.com/iconcomputing/techo5-hud",
+      "page": "https://github.com/iconcomputing/techo5-hud#readme",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "requires": [
+            "api1",
+            "turn1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.63",
+            "spot": "v1.4.63"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/iconcomputing/techo5-hud/releases/download/v0.1.0/techo5-hud-arm",
+              "sha256": "0234dc711ff6de1a1f34d0dfca487083aed48eedcb0f8ec4d24eb472c6193508",
+              "size": 5046432
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 24,
+          "disk_mb": 4,
+          "manifest": {
+            "url": "https://github.com/iconcomputing/techo5-hud/releases/download/v0.1.0/addon.json",
+            "sha256": "4178dc7c7733edfab0e52e3ca073168a6c88ab455a7045891962d20c7e22a477",
+            "size": 173
+          },
+          "api": 1,
+          "capabilities": [
+            "turn.style"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "techo5-vass",
+      "name": "Video Assistant Picker",
+      "author": "adocampo",
+      "summary": "A vass search that could be several videos goes on the screen as a list, and a tap plays the one chosen.",
+      "repo": "https://github.com/adocampo/techo5-vass",
+      "page": "https://github.com/adocampo/techo5-vass#readme",
+      "versions": [
+        {
+          "version": "0.1.2",
+          "requires": [
+            "api1",
+            "screen1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.63",
+            "spot": "v1.4.63"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/adocampo/techo5-vass/releases/download/v0.1.2/techo5-vass-arm",
+              "sha256": "d6d3c19e3a634bb46ac6a036227352de74f3c0fc8cfc3cddeca8a4f894d92427",
+              "size": 7405728
+            },
+            "arm64": {
+              "url": "https://github.com/adocampo/techo5-vass/releases/download/v0.1.2/techo5-vass-arm64",
+              "sha256": "c2efe1c4ab9203dd4e410fe9a807dd2868abcfdeeb12e081db80c8bfd89f819b",
+              "size": 6946976
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 25,
+          "disk_mb": 4,
+          "manifest": {
+            "url": "https://github.com/adocampo/techo5-vass/releases/download/v0.1.2/addon.json",
+            "sha256": "e89e879976789a7a5c09b06cf9baed8903b923ac640f9be6a33f1c14bcf8ab23",
+            "size": 981
+          },
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "settings",
+            "screen",
+            "keepawake"
+          ],
+          "commands": [
+            "pick",
+            "channels",
+            "cont"
           ]
         }
       ]
