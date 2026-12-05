@@ -5,14 +5,14 @@
 The add-ons TECHO5's catalog offers now, at their newest version. Install one from the device's
 setup page: **System > Add-ons**. A device lists only those its model and TECHO5 version can run.
 
-Catalog serial 12.
+Catalog serial 13.
 
 | Add-on | What it does | Version | Runs on | Source |
 |---|---|---|---|---|
 | **Plex player** | Makes the device a player in Plex apps, so music and films cast from your Plex Media Server play on it. | 0.4.1 | Echo Show (TECHO5 v1.6.57+); Echo Spot (TECHO5 Spot v1.4.57+); Echo Dot (TECHO5 Dot v1.0.84+) | [techo5-plex](https://github.com/HuskerMinion/techo5-plex#readme) |
 | **NetBird** | Puts the device on your NetBird mesh, with NetBird's own client, so you reach it from anywhere on your network. | 0.2.2 | Echo Show (TECHO5 v1.6.53+); Echo Spot (TECHO5 Spot v1.4.53+); only Show 5 2nd gen, Show 5 1st gen, Show 8 1st gen, Show 8 2nd gen, Echo Spot | [techo5-netbird](https://github.com/tioan/techo5-netbird#readme) |
 | **Browser** | Runs a real browser (Chromium) full screen on the device: YouTube's TV app, and up to five pages of your own. | 0.1.4 | Echo Show (TECHO5 v1.6.59+); Echo Spot (TECHO5 Spot v1.4.59+) | [techo5-browser](https://github.com/HuskerMinion/techo5-browser#readme) |
-| **Games (preview)** | Plays old games full screen with RetroArch (Commodore 64, NES, Game Boy, Game Boy Advance, Nintendo 64) by touch, Bluetooth controller or keyboard, from uploads or your network library. A preview. | 0.2.0 | Echo Show (TECHO5 v1.6.63+) | [techo5-games](https://github.com/HuskerMinion/techo5-games#readme) |
+| **Games (preview)** | Plays old games full screen with RetroArch (Commodore 64, NES, Game Boy, Game Boy Advance, Nintendo 64) by touch, Bluetooth controller or keyboard, from uploads or your network library. A preview. | 0.2.1 | Echo Show (TECHO5 v1.6.63+) | [techo5-games](https://github.com/HuskerMinion/techo5-games#readme) |
 | **Pulse** | A Turn screen and light ring look: a pulse that listens, thinks and replies. The sample for add-on looks. | 0.1.0 | Echo Show (TECHO5 v1.6.63+); Echo Spot (TECHO5 Spot v1.4.63+); Echo Dot (TECHO5 Dot v1.0.90+) | [techo5-turn-pulse](https://github.com/HuskerMinion/techo5-turn-pulse#readme) |
 | **HUD** | A holographic look for the Turn screen: turning cyan rings, a scanning arc while it thinks, and a core that swells with the voice. | 0.1.0 | Echo Show (TECHO5 v1.6.63+); Echo Spot (TECHO5 Spot v1.4.63+) | [techo5-hud](https://github.com/iconcomputing/techo5-hud#readme) |
 | **Video Assistant Picker** | A vass search that could be several videos goes on the screen as a list, and a tap plays the one chosen. | 0.1.2 | Echo Show (TECHO5 v1.6.63+); Echo Spot (TECHO5 Spot v1.4.63+) | [techo5-vass](https://github.com/adocampo/techo5-vass#readme) |
