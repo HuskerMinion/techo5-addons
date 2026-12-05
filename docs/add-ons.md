@@ -5,7 +5,7 @@
 The add-ons TECHO5's catalog offers now, at their newest version. Install one from the device's
 setup page: **System > Add-ons**. A device lists only those its model and TECHO5 version can run.
 
-Catalog serial 13.
+Catalog serial 14.
 
 | Add-on | What it does | Version | Runs on | Source |
 |---|---|---|---|---|
@@ -14,7 +14,9 @@ Catalog serial 13.
 | **Browser** | Runs a real browser (Chromium) full screen on the device: YouTube's TV app, and up to five pages of your own. | 0.1.4 | Echo Show (TECHO5 v1.6.59+); Echo Spot (TECHO5 Spot v1.4.59+) | [techo5-browser](https://github.com/HuskerMinion/techo5-browser#readme) |
 | **Games (preview)** | Plays old games full screen with RetroArch (Commodore 64, NES, Game Boy, Game Boy Advance, Nintendo 64) by touch, Bluetooth controller or keyboard, from uploads or your network library. A preview. | 0.2.1 | Echo Show (TECHO5 v1.6.63+) | [techo5-games](https://github.com/HuskerMinion/techo5-games#readme) |
 | **Pulse** | A Turn screen and light ring look: a pulse that listens, thinks and replies. The sample for add-on looks. | 0.1.0 | Echo Show (TECHO5 v1.6.63+); Echo Spot (TECHO5 Spot v1.4.63+); Echo Dot (TECHO5 Dot v1.0.90+) | [techo5-turn-pulse](https://github.com/HuskerMinion/techo5-turn-pulse#readme) |
-| **HUD** | A holographic look for the Turn screen: turning cyan rings, a scanning arc while it thinks, and a core that swells with the voice. | 0.1.0 | Echo Show (TECHO5 v1.6.63+); Echo Spot (TECHO5 Spot v1.4.63+) | [techo5-hud](https://github.com/iconcomputing/techo5-hud#readme) |
-| **Video Assistant Picker** | A vass search that could be several videos goes on the screen as a list, and a tap plays the one chosen. | 0.1.2 | Echo Show (TECHO5 v1.6.63+); Echo Spot (TECHO5 Spot v1.4.63+) | [techo5-vass](https://github.com/adocampo/techo5-vass#readme) |
+| **HUD** | A holographic look for the Turn screen: turning cyan rings, a scanning arc while it thinks, and a core that swells with the voice. | 0.1.1 | Echo Show (TECHO5 v1.6.63+); Echo Spot (TECHO5 Spot v1.4.63+) | [techo5-hud](https://github.com/iconcomputing/techo5-hud#readme) |
+| **Video Assistant Picker** | A vass search that could be several videos goes on the screen as a list, and a tap plays the one chosen. | 0.1.3 | Echo Show (TECHO5 v1.6.63+); Echo Spot (TECHO5 Spot v1.4.63+) | [techo5-vass](https://github.com/adocampo/techo5-vass#readme) |
+| **Live Weather** | An animated weather page: a sky picture for the weather now (rain, snow, mist, glare, twinkling stars and lightning laid over it), the temperature and details, and a five-day forecast. | 0.1.2 | Echo Show (TECHO5 v1.6.63+) | [techo5-weather](https://github.com/iconcomputing/techo5-weather#readme) |
+| **Mealie** | Your Mealie shopping list, meal plan and recipes on the screen: check items off, cook step by step with timers, tonight's meal by the clock. | 1.0.1 | Echo Show (TECHO5 v1.6.63+) | [techo5-mealie](https://github.com/nachtschatt3n/techo5-mealie#readme) |
 
 How an add-on gets listed: [the README](../README.md#for-authors-getting-an-add-on-listed).

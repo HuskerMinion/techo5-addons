@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 13,
+  "serial": 14,
   "addons": [
     {
       "id": "techo5-plex",
@@ -1063,6 +1063,42 @@
           "capabilities": [
             "turn.style"
           ]
+        },
+        {
+          "version": "0.1.1",
+          "requires": [
+            "api1",
+            "turn1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.63",
+            "spot": "v1.4.63"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/iconcomputing/techo5-hud/releases/download/v0.1.1/techo5-hud-arm",
+              "sha256": "0b4992c9b5bcf952bee6b73b5e0383ee14b389bb6782fec11227a05e3f77e9a7",
+              "size": 5308576
+            },
+            "arm64": {
+              "url": "https://github.com/iconcomputing/techo5-hud/releases/download/v0.1.1/techo5-hud-arm64",
+              "sha256": "b501b77132b08532810d33c6b7dcdca82f349bc8cb888c5ff3eea0e47291a0f8",
+              "size": 5111968
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 24,
+          "disk_mb": 4,
+          "manifest": {
+            "url": "https://github.com/iconcomputing/techo5-hud/releases/download/v0.1.1/addon.json",
+            "sha256": "56ab82a472d8e25025e29b9594d73716e20794ab01e71ffc3fee031d67ac70cf",
+            "size": 173
+          },
+          "api": 1,
+          "capabilities": [
+            "turn.style"
+          ]
         }
       ]
     },
@@ -1117,6 +1153,176 @@
             "channels",
             "cont"
           ]
+        },
+        {
+          "version": "0.1.3",
+          "requires": [
+            "api1",
+            "screen1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.63",
+            "spot": "v1.4.63"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/adocampo/techo5-vass/releases/download/v0.1.3/techo5-vass-arm",
+              "sha256": "ca0f0de6c34d8cf8c9bdfbef450584e1dbec7649cdd02ebe89d7ecd69ab1945e",
+              "size": 7405728
+            },
+            "arm64": {
+              "url": "https://github.com/adocampo/techo5-vass/releases/download/v0.1.3/techo5-vass-arm64",
+              "sha256": "15baca11b9aeeec766d5408c7a49e0c2df25f9abfc52cd1771bc273ac7a08f8a",
+              "size": 6946976
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 25,
+          "disk_mb": 4,
+          "manifest": {
+            "url": "https://github.com/adocampo/techo5-vass/releases/download/v0.1.3/addon.json",
+            "sha256": "adc5a8a6b2b22818d24ea47f0bea20574bf6a0ff4d7f3d6a5cbe1e4e303a7a70",
+            "size": 981
+          },
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "settings",
+            "screen",
+            "keepawake"
+          ],
+          "commands": [
+            "pick",
+            "channels",
+            "cont"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "techo5-weather",
+      "name": "Live Weather",
+      "author": "iconcomputing",
+      "summary": "An animated weather page: a sky picture for the weather now (rain, snow, mist, glare, twinkling stars and lightning laid over it), the temperature and details, and a five-day forecast.",
+      "repo": "https://github.com/iconcomputing/techo5-weather",
+      "page": "https://github.com/iconcomputing/techo5-weather#readme",
+      "versions": [
+        {
+          "version": "0.1.2",
+          "requires": [
+            "api1",
+            "screen1",
+            "voice1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.63"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/iconcomputing/techo5-weather/releases/download/v0.1.2/techo5-weather-arm",
+              "sha256": "a2fb1ce8a593d8a2fcd2aeffffda641d1d7ff43c4ad8f9a6f8b74cbeb64e6f05",
+              "size": 5701792
+            },
+            "arm64": {
+              "url": "https://github.com/iconcomputing/techo5-weather/releases/download/v0.1.2/techo5-weather-arm64",
+              "sha256": "ea13ec05a4115ccd51a45f8f33d078754b07cc308a44cd58c279a993b1c34003",
+              "size": 5570720
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 48,
+          "disk_mb": 4,
+          "manifest": {
+            "url": "https://github.com/iconcomputing/techo5-weather/releases/download/v0.1.2/addon.json",
+            "sha256": "d487b2c862393d2fdff5cfd138b3525fc6619e3577704c91fa04de746a4cfc94",
+            "size": 747
+          },
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "screen",
+            "ha.read"
+          ],
+          "commands": [
+            "open"
+          ],
+          "ha_read": [
+            "weather.forecast_home",
+            "weather.forecast_home:temperature",
+            "weather.forecast_home:humidity",
+            "weather.forecast_home:wind_speed",
+            "weather.forecast_home:wind_bearing",
+            "weather.forecast_home:pressure",
+            "weather.forecast_home:uv_index",
+            "weather.forecast_home:temperature_unit",
+            "weather.forecast_home:wind_speed_unit",
+            "weather.forecast_home:pressure_unit",
+            "sun.sun",
+            "input_text.techo5_weather_forecast",
+            "input_text.techo5_weather_now"
+          ],
+          "icon": "mdi:weather-partly-cloudy"
+        }
+      ]
+    },
+    {
+      "id": "techo5-mealie",
+      "name": "Mealie",
+      "author": "nachtschatt3n",
+      "summary": "Your Mealie shopping list, meal plan and recipes on the screen: check items off, cook step by step with timers, tonight's meal by the clock.",
+      "repo": "https://github.com/nachtschatt3n/techo5-mealie",
+      "page": "https://github.com/nachtschatt3n/techo5-mealie#readme",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "requires": [
+            "api1",
+            "screen1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.63"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/nachtschatt3n/techo5-mealie/releases/download/v1.0.1/techo5-mealie-arm",
+              "sha256": "44ba09623e19f609d6964ba8b56bc5ee42a4bdcca73d375558531fd35d078719",
+              "size": 8323232
+            },
+            "arm64": {
+              "url": "https://github.com/nachtschatt3n/techo5-mealie/releases/download/v1.0.1/techo5-mealie-arm64",
+              "sha256": "46a44de40906ade6e18a0ca7bc6e35b3e23972118569ed4327c07514a290e0e1",
+              "size": 7864480
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 48,
+          "disk_mb": 10,
+          "manifest": {
+            "url": "https://github.com/nachtschatt3n/techo5-mealie/releases/download/v1.0.1/addon.json",
+            "sha256": "7b0b11712ddc8ce4685c28299d6ad427bd37fc9b831974ddb9f1d1523f78f1bd",
+            "size": 1592
+          },
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "timers",
+            "keepawake",
+            "settings",
+            "entities",
+            "screen"
+          ],
+          "commands": [
+            "show",
+            "step"
+          ],
+          "entities": [
+            "switch.keep_awake",
+            "sensor.shopping_list"
+          ],
+          "icon": "mdi:chef-hat"
         }
       ]
     }
