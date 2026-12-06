@@ -5,7 +5,7 @@
 The add-ons TECHO5's catalog offers now, at their newest version. Install one from the device's
 setup page: **System > Add-ons**. A device lists only those its model and TECHO5 version can run.
 
-Catalog serial 14.
+Catalog serial 15.
 
 | Add-on | What it does | Version | Runs on | Source |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Catalog serial 14.
 | **HUD** | A holographic look for the Turn screen: turning cyan rings, a scanning arc while it thinks, and a core that swells with the voice. | 0.1.1 | Echo Show (TECHO5 v1.6.63+); Echo Spot (TECHO5 Spot v1.4.63+) | [techo5-hud](https://github.com/iconcomputing/techo5-hud#readme) |
 | **Video Assistant Picker** | A vass search that could be several videos goes on the screen as a list, and a tap plays the one chosen. | 0.1.3 | Echo Show (TECHO5 v1.6.63+); Echo Spot (TECHO5 Spot v1.4.63+) | [techo5-vass](https://github.com/adocampo/techo5-vass#readme) |
 | **Live Weather** | An animated weather page: a sky picture for the weather now (rain, snow, mist, glare, twinkling stars and lightning laid over it), the temperature and details, and a five-day forecast. | 0.1.2 | Echo Show (TECHO5 v1.6.63+) | [techo5-weather](https://github.com/iconcomputing/techo5-weather#readme) |
-| **Mealie** | Your Mealie shopping list, meal plan and recipes on the screen: check items off, cook step by step with timers, tonight's meal by the clock. | 1.0.1 | Echo Show (TECHO5 v1.6.63+) | [techo5-mealie](https://github.com/nachtschatt3n/techo5-mealie#readme) |
+| **Mealie** | Your Mealie shopping list, meal plan and recipes on the screen: check items off, cook step by step with timers, tonight's meal by the clock. | 1.1.0 | Echo Show (TECHO5 v1.6.64+) | [techo5-mealie](https://github.com/nachtschatt3n/techo5-mealie#readme) |
+| **Faces** | Gives the turn screen a face that listens, thinks and speaks, laid over Rainbow, the cue light or captions, or on a page of its own. | 0.1.1 | Echo Show (TECHO5 v1.6.63+); Echo Spot (TECHO5 Spot v1.4.63+) | [techo5-turn-faces](https://github.com/Wadim-dev/techo5-turn-faces#readme) |
 
 How an add-on gets listed: [the README](../README.md#for-authors-getting-an-add-on-listed).

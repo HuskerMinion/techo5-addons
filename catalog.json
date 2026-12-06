@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 14,
+  "serial": 15,
   "addons": [
     {
       "id": "techo5-plex",
@@ -1323,6 +1323,106 @@
             "sensor.shopping_list"
           ],
           "icon": "mdi:chef-hat"
+        },
+        {
+          "version": "1.1.0",
+          "requires": [
+            "api1",
+            "screen1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.64"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/nachtschatt3n/techo5-mealie/releases/download/v1.1.0/techo5-mealie-arm",
+              "sha256": "bf698584194b6a3c43466261a1b16738471268e7f7783685cb2a2a71b8c23628",
+              "size": 8323232
+            },
+            "arm64": {
+              "url": "https://github.com/nachtschatt3n/techo5-mealie/releases/download/v1.1.0/techo5-mealie-arm64",
+              "sha256": "648f807fa6b92874b4ceb71f179fb878fb95a5752b3b1c5502a9a692dc4d5b88",
+              "size": 7864480
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 48,
+          "disk_mb": 10,
+          "manifest": {
+            "url": "https://github.com/nachtschatt3n/techo5-mealie/releases/download/v1.1.0/addon.json",
+            "sha256": "c453c1d2da5a290550542db36233f20622951d062e766e5d85fc43e1003434de",
+            "size": 1592
+          },
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "timers",
+            "keepawake",
+            "settings",
+            "entities",
+            "screen"
+          ],
+          "commands": [
+            "show",
+            "step"
+          ],
+          "entities": [
+            "switch.keep_awake",
+            "sensor.shopping_list"
+          ],
+          "icon": "mdi:chef-hat"
+        }
+      ]
+    },
+    {
+      "id": "techo5-turn-faces",
+      "name": "Faces",
+      "author": "Wadim-dev",
+      "summary": "Gives the turn screen a face that listens, thinks and speaks, laid over Rainbow, the cue light or captions, or on a page of its own.",
+      "repo": "https://github.com/Wadim-dev/techo5-turn-faces",
+      "page": "https://github.com/Wadim-dev/techo5-turn-faces#readme",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "requires": [
+            "api1",
+            "turn1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.63",
+            "spot": "v1.4.63"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/Wadim-dev/techo5-turn-faces/releases/download/v0.1.1/techo5-turn-faces-arm",
+              "sha256": "bec3610b1a117ce3a2d5229a12828d03d79cc041a339bceaeea08aa2bd8e3367",
+              "size": 5832864
+            },
+            "arm64": {
+              "url": "https://github.com/Wadim-dev/techo5-turn-faces/releases/download/v0.1.1/techo5-turn-faces-arm64",
+              "sha256": "b26b771c4ffa017ef20bb06f17bb8fa86496cfda24cd787fdeb3efc29a3305ad",
+              "size": 5767328
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 24,
+          "disk_mb": 8,
+          "manifest": {
+            "url": "https://github.com/Wadim-dev/techo5-turn-faces/releases/download/v0.1.1/addon.json",
+            "sha256": "0ae3c57488b89966b83deaaf4cda378d8da9648a501e1d8fac3b873e9827fb60",
+            "size": 1206
+          },
+          "api": 1,
+          "capabilities": [
+            "turn.style",
+            "settings",
+            "entities"
+          ],
+          "entities": [
+            "select.face"
+          ]
         }
       ]
     }
