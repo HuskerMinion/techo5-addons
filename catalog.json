@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 16,
+  "serial": 17,
   "addons": [
     {
       "id": "techo5-plex",
@@ -1650,6 +1650,51 @@
           "api": 1,
           "capabilities": [
             "turn.style"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "techo5-skin-harbor",
+      "name": "Harbor",
+      "author": "HuskerMinion",
+      "summary": "A screen skin: slate water at dusk behind the screen and frosted cards like wet stone with a brass edge. The sample for add-on skins.",
+      "repo": "https://github.com/HuskerMinion/techo5-skin-harbor",
+      "page": "https://github.com/HuskerMinion/techo5-skin-harbor#readme",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "requires": [
+            "api1",
+            "skin1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.67"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-skin-harbor/releases/download/v0.1.0/techo5-skin-harbor-arm",
+              "sha256": "3290839ab6bfa8db4c2ed4109050bc6e7bc44ebfb05fb6d3a7f923d7228e36dc",
+              "size": 3670176
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-skin-harbor/releases/download/v0.1.0/techo5-skin-harbor-arm64",
+              "sha256": "df5032c5db1eeb2e464851cebe655a6712331ed820b67cb0c2d42f50456f2cfb",
+              "size": 3539104
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 32,
+          "disk_mb": 8,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-skin-harbor/releases/download/v0.1.0/addon.json",
+            "sha256": "5eb4a50bc4c64a7ab2f01be22b777b0b1ada6950103395ad6454034dc347595a",
+            "size": 190
+          },
+          "api": 1,
+          "capabilities": [
+            "screen.skin"
           ]
         }
       ]
