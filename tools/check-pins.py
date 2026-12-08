@@ -29,7 +29,7 @@ import urllib.request
 
 # The catalog format this script reads, and the features a version may require whose pins it checks.
 FORMAT = 2
-KNOWN = {"files", "api1", "screen1", "voice1", "hold1", "panel1", "tmp1", "turn1", "library1", "skin1"}
+KNOWN = {"files", "api1", "screen1", "voice1", "hold1", "panel1", "tmp1", "turn1", "library1", "skin1", "turn2", "device1", "page1", "card1", "sound1", "face1", "radio1", "look1", "mic1"}
 SAFE_NAME = re.compile(r"[A-Za-z0-9._-]+")
 
 
