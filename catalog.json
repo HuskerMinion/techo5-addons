@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 17,
+  "serial": 18,
   "addons": [
     {
       "id": "techo5-plex",
@@ -1695,6 +1695,105 @@
           "api": 1,
           "capabilities": [
             "screen.skin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "techo5-turn-jarvis",
+      "name": "Jarvis",
+      "author": "Binaryman1979",
+      "summary": "A light ring look for voice turns on the Dots: an ice-cyan scanner while listening, gold orbits while thinking, an ice-cyan standing wave while replying.",
+      "repo": "https://github.com/Binaryman1979/techo5-turn-jarvis",
+      "page": "https://github.com/Binaryman1979/techo5-turn-jarvis#readme",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "requires": [
+            "api1",
+            "turn1"
+          ],
+          "min_techo5": {
+            "dot": "v1.0.90"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/Binaryman1979/techo5-turn-jarvis/releases/download/v0.1.0/techo5-turn-jarvis-arm",
+              "sha256": "7a7695a3b2d28601d912254de4932b14a58b60a5eddbe6ae72f8732998616cd9",
+              "size": 3604640
+            },
+            "arm64": {
+              "url": "https://github.com/Binaryman1979/techo5-turn-jarvis/releases/download/v0.1.0/techo5-turn-jarvis-arm64",
+              "sha256": "d17d322b2bcf6c81c24e6f016a51bca21fd84df84a145c0c8b1b98a4332781a2",
+              "size": 3539104
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 8,
+          "disk_mb": 8,
+          "manifest": {
+            "url": "https://github.com/Binaryman1979/techo5-turn-jarvis/releases/download/v0.1.0/addon.json",
+            "sha256": "dff88ae9d03a9fc514e0f3be049a65c634e3c266a9062edd497b82af4781c5b0",
+            "size": 188
+          },
+          "api": 1,
+          "capabilities": [
+            "turn.style"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "techo5-eq",
+      "name": "Mid EQ",
+      "author": "HuskerMinion",
+      "summary": "Three mid EQ bands between Bass and Treble (500 Hz, 1.2 kHz, 3 kHz, -6 to +6 dB), as Home Assistant numbers and a page on the screen. Idea and bands by gitze.",
+      "repo": "https://github.com/HuskerMinion/techo5-eq",
+      "page": "https://github.com/HuskerMinion/techo5-eq#readme",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "requires": [
+            "api1",
+            "screen1",
+            "sound1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.69",
+            "spot": "v1.4.69"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-eq/releases/download/v0.1.0/techo5-eq-arm",
+              "sha256": "dc4d07171841591c9f0765030ea576c04b302bb07208b0373b1fc90ecc99713b",
+              "size": 3801248
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-eq/releases/download/v0.1.0/techo5-eq-arm64",
+              "sha256": "cb792777d4492a410e26b35881b87fcfb58a8a557ec427bbe4a229c2a38e9c9f",
+              "size": 3735712
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 16,
+          "disk_mb": 8,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-eq/releases/download/v0.1.0/addon.json",
+            "sha256": "d9c3dbc5478057cce42b7a8f4613d4c21f6ba57741fe4ed8016993945710db30",
+            "size": 807
+          },
+          "api": 1,
+          "capabilities": [
+            "entities",
+            "screen",
+            "sound.tone"
+          ],
+          "entities": [
+            "number.low_mid",
+            "number.mid",
+            "number.high_mid"
           ]
         }
       ]
