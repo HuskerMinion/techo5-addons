@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 15,
+  "serial": 16,
   "addons": [
     {
       "id": "techo5-plex",
@@ -1029,7 +1029,7 @@
       "id": "techo5-hud",
       "name": "HUD",
       "author": "iconcomputing",
-      "summary": "A holographic look for the Turn screen: turning cyan rings, a scanning arc while it thinks, and a core that swells with the voice.",
+      "summary": "A holographic look for the Turn screen: turning rings, a scanning arc while it thinks, and a core that swells with the voice, in a color of your choice.",
       "repo": "https://github.com/iconcomputing/techo5-hud",
       "page": "https://github.com/iconcomputing/techo5-hud#readme",
       "versions": [
@@ -1098,6 +1098,47 @@
           "api": 1,
           "capabilities": [
             "turn.style"
+          ]
+        },
+        {
+          "version": "0.2.0",
+          "requires": [
+            "api1",
+            "turn1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.63",
+            "spot": "v1.4.63"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/iconcomputing/techo5-hud/releases/download/v0.2.0/techo5-hud-arm",
+              "sha256": "cbcc2ad6e3352f6859abc3a10a405952d2c7e1c4fa00b6392af976f02dd4edd8",
+              "size": 5308576
+            },
+            "arm64": {
+              "url": "https://github.com/iconcomputing/techo5-hud/releases/download/v0.2.0/techo5-hud-arm64",
+              "sha256": "384a2b2ab5a8aa3ddc7135bf24b698b2e7e9f13f63aa1cdacf97abf66f5b3e0a",
+              "size": 5177504
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 32,
+          "disk_mb": 4,
+          "manifest": {
+            "url": "https://github.com/iconcomputing/techo5-hud/releases/download/v0.2.0/addon.json",
+            "sha256": "3cb6d8568968704c1bb84609dceb42a1eae73db457296f4d4170bcdb5626fd42",
+            "size": 550
+          },
+          "api": 1,
+          "capabilities": [
+            "turn.style",
+            "settings",
+            "entities"
+          ],
+          "entities": [
+            "select.colour"
           ]
         }
       ]
@@ -1197,6 +1238,51 @@
             "channels",
             "cont"
           ]
+        },
+        {
+          "version": "0.1.4",
+          "requires": [
+            "api1",
+            "screen1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.63",
+            "spot": "v1.4.63"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/adocampo/techo5-vass/releases/download/v0.1.4/techo5-vass-arm",
+              "sha256": "dd15767aef7368805fa74c48a2d6090864041876812ff72952137e69f773da0b",
+              "size": 7405728
+            },
+            "arm64": {
+              "url": "https://github.com/adocampo/techo5-vass/releases/download/v0.1.4/techo5-vass-arm64",
+              "sha256": "ae0177a673cd0030dab0fad6dc4b5574f86a994af4db1e663c2258524efef4eb",
+              "size": 6946976
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 25,
+          "disk_mb": 4,
+          "manifest": {
+            "url": "https://github.com/adocampo/techo5-vass/releases/download/v0.1.4/addon.json",
+            "sha256": "704b316bb9adbcd839a544b57defc896570622147d311c1ae87fb58ff1d7a192",
+            "size": 1279
+          },
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "settings",
+            "screen",
+            "keepawake"
+          ],
+          "commands": [
+            "pick",
+            "channels",
+            "cont",
+            "set_config"
+          ]
         }
       ]
     },
@@ -1204,7 +1290,7 @@
       "id": "techo5-weather",
       "name": "Live Weather",
       "author": "iconcomputing",
-      "summary": "An animated weather page: a sky picture for the weather now (rain, snow, mist, glare, twinkling stars and lightning laid over it), the temperature and details, and a five-day forecast.",
+      "summary": "An animated weather page: a sky picture for the weather now (rain, snow, mist, glare, twinkling stars and lightning laid over it), the temperature and details, and a forecast by day or by hour.",
       "repo": "https://github.com/iconcomputing/techo5-weather",
       "page": "https://github.com/iconcomputing/techo5-weather#readme",
       "versions": [
@@ -1262,6 +1348,64 @@
             "sun.sun",
             "input_text.techo5_weather_forecast",
             "input_text.techo5_weather_now"
+          ],
+          "icon": "mdi:weather-partly-cloudy"
+        },
+        {
+          "version": "0.2.0",
+          "requires": [
+            "api1",
+            "screen1",
+            "voice1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.63"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/iconcomputing/techo5-weather/releases/download/v0.2.0/techo5-weather-arm",
+              "sha256": "3018f65b3c28e53e02102a30d33f658367cac6bd78bc20eb1a50b4f013a1aeba",
+              "size": 5701792
+            },
+            "arm64": {
+              "url": "https://github.com/iconcomputing/techo5-weather/releases/download/v0.2.0/techo5-weather-arm64",
+              "sha256": "e159276b29a06b69b536f3ea6bce06e89e6eb6f2da3aba54582f939a6786ce77",
+              "size": 5570720
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 48,
+          "disk_mb": 4,
+          "manifest": {
+            "url": "https://github.com/iconcomputing/techo5-weather/releases/download/v0.2.0/addon.json",
+            "sha256": "af84a688083ffec77ddd02cc3b1f0832ca02996c3db4f6c8a8185cb6351cfdc8",
+            "size": 787
+          },
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "screen",
+            "ha.read"
+          ],
+          "commands": [
+            "open"
+          ],
+          "ha_read": [
+            "weather.forecast_home",
+            "weather.forecast_home:temperature",
+            "weather.forecast_home:humidity",
+            "weather.forecast_home:wind_speed",
+            "weather.forecast_home:wind_bearing",
+            "weather.forecast_home:pressure",
+            "weather.forecast_home:uv_index",
+            "weather.forecast_home:temperature_unit",
+            "weather.forecast_home:wind_speed_unit",
+            "weather.forecast_home:pressure_unit",
+            "sun.sun",
+            "input_text.techo5_weather_forecast",
+            "input_text.techo5_weather_now",
+            "input_text.techo5_weather_hourly"
           ],
           "icon": "mdi:weather-partly-cloudy"
         }
@@ -1422,6 +1566,90 @@
           ],
           "entities": [
             "select.face"
+          ]
+        },
+        {
+          "version": "0.3.0",
+          "requires": [
+            "api1",
+            "turn1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.63",
+            "spot": "v1.4.63"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/Wadim-dev/techo5-turn-faces/releases/download/v0.3.0/techo5-turn-faces-arm",
+              "sha256": "8ed8275a120b1add13ce7cb9e4255c5a6901e730c72796c4eac0a020f1a203b5",
+              "size": 15007904
+            },
+            "arm64": {
+              "url": "https://github.com/Wadim-dev/techo5-turn-faces/releases/download/v0.3.0/techo5-turn-faces-arm64",
+              "sha256": "df508f427b6eb51fc53d993ee26e5f367a0b3724d762c90885a32a159d5f8868",
+              "size": 14942368
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 32,
+          "disk_mb": 8,
+          "manifest": {
+            "url": "https://github.com/Wadim-dev/techo5-turn-faces/releases/download/v0.3.0/addon.json",
+            "sha256": "96c5bdcb2942fecbe5677ece4e2c16eac686f3b52f36225b67073a3b6f2b2d00",
+            "size": 4130
+          },
+          "api": 1,
+          "capabilities": [
+            "turn.style",
+            "settings",
+            "entities"
+          ],
+          "entities": [
+            "select.face",
+            "select.face2",
+            "select.backdrop",
+            "button.next"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "techo5-turn-mochi",
+      "name": "Mochi",
+      "author": "bitvive",
+      "summary": "A little rice cake on the turn screen that listens, thinks, bounces through its reply and reacts to how the conversation ends.",
+      "repo": "https://github.com/bitvive/HeyMochi-",
+      "page": "https://github.com/bitvive/HeyMochi-#readme",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "requires": [
+            "api1",
+            "turn1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.63"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/bitvive/HeyMochi-/releases/download/v0.2.0/techo5-turn-mochi-arm",
+              "sha256": "3dfd0dd182912ac75fd2e3a4b33f0407bdfdeb0174ae62af186ae1acca25a729",
+              "size": 5243040
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 24,
+          "disk_mb": 8,
+          "manifest": {
+            "url": "https://github.com/bitvive/HeyMochi-/releases/download/v0.2.0/addon.json",
+            "sha256": "88352a3aae0536892bbf92c0c7773496d4b50576eae29170825fc9d2645a050c",
+            "size": 187
+          },
+          "api": 1,
+          "capabilities": [
+            "turn.style"
           ]
         }
       ]
