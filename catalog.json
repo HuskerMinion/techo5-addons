@@ -1797,6 +1797,54 @@
           ]
         }
       ]
+    },
+    {
+      "id": "techo5-jarvis",
+      "name": "Jarvis HUD",
+      "author": "kewe87",
+      "summary": "A heads-up display look for the Shows: the Jarvis skin, and a turn screen with a ring that listens, thinks and answers.",
+      "repo": "https://github.com/kewe87/techo5-jarvis",
+      "page": "https://github.com/kewe87/techo5-jarvis#readme",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "requires": [
+            "api1",
+            "skin1",
+            "turn1",
+            "turn2"
+          ],
+          "min_techo5": {
+            "show": "v1.6.67"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/kewe87/techo5-jarvis/releases/download/v0.2.0/techo5-jarvis-arm",
+              "sha256": "bdc017cf41e34fe50dc8715c10cb7aafae9fd760a4a7c268e43d87397bde05d1",
+              "size": 6422688
+            },
+            "arm64": {
+              "url": "https://github.com/kewe87/techo5-jarvis/releases/download/v0.2.0/techo5-jarvis-arm64",
+              "sha256": "5e2ac93c3d0f5e0f10fa51bcedf0cb9a9cee968215754fb0aaa6b41253fd024e",
+              "size": 6357152
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 16,
+          "disk_mb": 8,
+          "manifest": {
+            "url": "https://github.com/kewe87/techo5-jarvis/releases/download/v0.2.0/addon.json",
+            "sha256": "eac1868b907fcd92a175aa52c72a6274c9eabbc57bb29d98a59dca4e2ca56d10",
+            "size": 194
+          },
+          "api": 1,
+          "capabilities": [
+            "screen.skin",
+            "turn.style"
+          ]
+        }
+      ]
     }
   ]
 }
