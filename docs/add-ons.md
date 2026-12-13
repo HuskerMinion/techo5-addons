@@ -5,7 +5,7 @@
 The add-ons TECHO5's catalog offers now, at their newest version. Install one from the device's
 setup page: **System > Add-ons**. A device lists only those its model and TECHO5 version can run.
 
-Catalog serial 15.
+Catalog serial 20.
 
 | Add-on | What it does | Version | Runs on | Source |
 |---|---|---|---|---|
@@ -14,10 +14,16 @@ Catalog serial 15.
 | **Browser** | Runs a real browser (Chromium) full screen on the device: YouTube's TV app, and up to five pages of your own. | 0.1.4 | Echo Show (TECHO5 v1.6.59+); Echo Spot (TECHO5 Spot v1.4.59+) | [techo5-browser](https://github.com/HuskerMinion/techo5-browser#readme) |
 | **Games (preview)** | Plays old games full screen with RetroArch (Commodore 64, NES, Game Boy, Game Boy Advance, Nintendo 64) by touch, Bluetooth controller or keyboard, from uploads or your network library. A preview. | 0.2.1 | Echo Show (TECHO5 v1.6.63+) | [techo5-games](https://github.com/HuskerMinion/techo5-games#readme) |
 | **Pulse** | A Turn screen and light ring look: a pulse that listens, thinks and replies. The sample for add-on looks. | 0.1.0 | Echo Show (TECHO5 v1.6.63+); Echo Spot (TECHO5 Spot v1.4.63+); Echo Dot (TECHO5 Dot v1.0.90+) | [techo5-turn-pulse](https://github.com/HuskerMinion/techo5-turn-pulse#readme) |
-| **HUD** | A holographic look for the Turn screen: turning cyan rings, a scanning arc while it thinks, and a core that swells with the voice. | 0.1.1 | Echo Show (TECHO5 v1.6.63+); Echo Spot (TECHO5 Spot v1.4.63+) | [techo5-hud](https://github.com/iconcomputing/techo5-hud#readme) |
-| **Video Assistant Picker** | A vass search that could be several videos goes on the screen as a list, and a tap plays the one chosen. | 0.1.3 | Echo Show (TECHO5 v1.6.63+); Echo Spot (TECHO5 Spot v1.4.63+) | [techo5-vass](https://github.com/adocampo/techo5-vass#readme) |
-| **Live Weather** | An animated weather page: a sky picture for the weather now (rain, snow, mist, glare, twinkling stars and lightning laid over it), the temperature and details, and a five-day forecast. | 0.1.2 | Echo Show (TECHO5 v1.6.63+) | [techo5-weather](https://github.com/iconcomputing/techo5-weather#readme) |
+| **HUD** | A holographic look for the Turn screen: turning rings, a scanning arc while it thinks, and a core that swells with the voice, in a color of your choice. | 0.2.0 | Echo Show (TECHO5 v1.6.63+); Echo Spot (TECHO5 Spot v1.4.63+) | [techo5-hud](https://github.com/iconcomputing/techo5-hud#readme) |
+| **Video Assistant Picker** | A vass search that could be several videos goes on the screen as a list, and a tap plays the one chosen. | 0.1.5 | Echo Show (TECHO5 v1.6.65+); Echo Spot (TECHO5 Spot v1.4.65+) | [techo5-vass](https://github.com/adocampo/techo5-vass#readme) |
+| **Live Weather** | An animated weather page: a sky picture for the weather now (rain, snow, mist, glare, twinkling stars and lightning laid over it), the temperature and details, and a forecast by day or by hour. | 0.3.0 | Echo Show (TECHO5 v1.6.74+) | [techo5-weather](https://github.com/iconcomputing/techo5-weather#readme) |
 | **Mealie** | Your Mealie shopping list, meal plan and recipes on the screen: check items off, cook step by step with timers, tonight's meal by the clock. | 1.1.0 | Echo Show (TECHO5 v1.6.64+) | [techo5-mealie](https://github.com/nachtschatt3n/techo5-mealie#readme) |
-| **Faces** | Gives the turn screen a face that listens, thinks and speaks, laid over Rainbow, the cue light or captions, or on a page of its own. | 0.1.1 | Echo Show (TECHO5 v1.6.63+); Echo Spot (TECHO5 Spot v1.4.63+) | [techo5-turn-faces](https://github.com/Wadim-dev/techo5-turn-faces#readme) |
+| **Faces** | Gives the turn screen a face that listens, thinks and speaks, laid over Rainbow, the cue light or captions, or on a page of its own. | 0.3.0 | Echo Show (TECHO5 v1.6.63+); Echo Spot (TECHO5 Spot v1.4.63+) | [techo5-turn-faces](https://github.com/Wadim-dev/techo5-turn-faces#readme) |
+| **Mochi** | A little rice cake on the turn screen that listens, thinks, bounces through its reply and reacts to how the conversation ends. | 0.2.0 | Echo Show (TECHO5 v1.6.63+) | [HeyMochi-](https://github.com/bitvive/HeyMochi-#readme) |
+| **Harbor** | A screen skin: slate water at dusk behind the screen and frosted cards like wet stone with a brass edge. The sample for add-on skins. | 0.1.0 | Echo Show (TECHO5 v1.6.67+) | [techo5-skin-harbor](https://github.com/HuskerMinion/techo5-skin-harbor#readme) |
+| **Jarvis** | A light ring look for voice turns on the Dots: an ice-cyan scanner while listening, gold orbits while thinking, an ice-cyan standing wave while replying. | 0.1.0 | Echo Dot (TECHO5 Dot v1.0.90+) | [techo5-turn-jarvis](https://github.com/Binaryman1979/techo5-turn-jarvis#readme) |
+| **Mid EQ** | Three mid EQ bands between Bass and Treble (500 Hz, 1.2 kHz, 3 kHz, -6 to +6 dB), as Home Assistant numbers and a page on the screen. Idea and bands by gitze. | 0.1.0 | Echo Show (TECHO5 v1.6.69+); Echo Spot (TECHO5 Spot v1.4.69+) | [techo5-eq](https://github.com/HuskerMinion/techo5-eq#readme) |
+| **Jarvis HUD** | A heads-up display look for the Shows: the Jarvis skin, and a turn screen with a ring that listens, thinks and answers. | 0.2.0 | Echo Show (TECHO5 v1.6.67+) | [techo5-jarvis](https://github.com/kewe87/techo5-jarvis#readme) |
+| **Mira for TECHO5** | While Mira cooks with you, the screen shows the recipe: the current step, the servings and the ingredients, with Back, End and Next to tap. | 0.3.0 | Echo Show (TECHO5 v1.6.65+) | [mira-techo5](https://github.com/miraassist/mira-techo5#readme) |
 
 How an add-on gets listed: [the README](../README.md#for-authors-getting-an-add-on-listed).

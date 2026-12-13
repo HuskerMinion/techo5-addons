@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 19,
+  "serial": 20,
   "addons": [
     {
       "id": "techo5-plex",
@@ -1283,6 +1283,54 @@
             "cont",
             "set_config"
           ]
+        },
+        {
+          "version": "0.1.5",
+          "requires": [
+            "api1",
+            "screen1",
+            "page1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.65",
+            "spot": "v1.4.65"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/adocampo/techo5-vass/releases/download/v0.1.5/techo5-vass-arm",
+              "sha256": "a0ed4bd6917300477cb43bf71b27bb88b8ae64a384d481078d188b8ac97aa3c5",
+              "size": 7405728
+            },
+            "arm64": {
+              "url": "https://github.com/adocampo/techo5-vass/releases/download/v0.1.5/techo5-vass-arm64",
+              "sha256": "e908629cf8aad2a7e01530524421da2d899ef4970bd42d3c87ee1a05c9505179",
+              "size": 6946976
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 25,
+          "disk_mb": 4,
+          "manifest": {
+            "url": "https://github.com/adocampo/techo5-vass/releases/download/v0.1.5/addon.json",
+            "sha256": "9c4d75cc9f605622501292afcf3477a77f705f5061d756acc6c7682a0fa791ae",
+            "size": 1313
+          },
+          "drawer": false,
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "settings",
+            "screen",
+            "screen.full",
+            "keepawake"
+          ],
+          "commands": [
+            "pick",
+            "channels",
+            "cont",
+            "set_config"
+          ]
         }
       ]
     },
@@ -1386,6 +1434,69 @@
           "capabilities": [
             "commands",
             "screen",
+            "ha.read"
+          ],
+          "commands": [
+            "open"
+          ],
+          "ha_read": [
+            "weather.forecast_home",
+            "weather.forecast_home:temperature",
+            "weather.forecast_home:humidity",
+            "weather.forecast_home:wind_speed",
+            "weather.forecast_home:wind_bearing",
+            "weather.forecast_home:pressure",
+            "weather.forecast_home:uv_index",
+            "weather.forecast_home:temperature_unit",
+            "weather.forecast_home:wind_speed_unit",
+            "weather.forecast_home:pressure_unit",
+            "sun.sun",
+            "input_text.techo5_weather_forecast",
+            "input_text.techo5_weather_now",
+            "input_text.techo5_weather_hourly"
+          ],
+          "icon": "mdi:weather-partly-cloudy"
+        },
+        {
+          "version": "0.3.0",
+          "requires": [
+            "api1",
+            "screen1",
+            "voice1",
+            "standin1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.74"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/iconcomputing/techo5-weather/releases/download/v0.3.0/techo5-weather-arm",
+              "sha256": "59a6fad31aa3e9a8b08cd0d09c17a8e0bb5d60753522cfcc2dd2cc381c3e4595",
+              "size": 5701792
+            },
+            "arm64": {
+              "url": "https://github.com/iconcomputing/techo5-weather/releases/download/v0.3.0/techo5-weather-arm64",
+              "sha256": "b0488de59a22fa90655e31b85d3b4a8f2550be00766243c3f6e4943425e7c409",
+              "size": 5636256
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 48,
+          "disk_mb": 4,
+          "manifest": {
+            "url": "https://github.com/iconcomputing/techo5-weather/releases/download/v0.3.0/addon.json",
+            "sha256": "8f24b3070cf41d64fab513d58ea9dcc8725e36fb02d94088d1dc7a59197e9006",
+            "size": 833
+          },
+          "stands_in": [
+            "weather"
+          ],
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "screen",
+            "screen.standin",
             "ha.read"
           ],
           "commands": [
@@ -1842,6 +1953,62 @@
           "capabilities": [
             "screen.skin",
             "turn.style"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "techo5-mira",
+      "name": "Mira for TECHO5",
+      "author": "miraassist",
+      "summary": "While Mira cooks with you, the screen shows the recipe: the current step, the servings and the ingredients, with Back, End and Next to tap.",
+      "repo": "https://github.com/miraassist/mira-techo5",
+      "page": "https://github.com/miraassist/mira-techo5#readme",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "requires": [
+            "api1",
+            "screen1",
+            "page1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.65"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/miraassist/mira-techo5/releases/download/v0.3.0/techo5-mira-arm",
+              "sha256": "f17252b8b123635622206447b4e87891973fff49696fcbb444feed9ac97c7770",
+              "size": 7274656
+            },
+            "arm64": {
+              "url": "https://github.com/miraassist/mira-techo5/releases/download/v0.3.0/techo5-mira-arm64",
+              "sha256": "e936eef9fb41b22c43f5a8ad3a07b5049b1878b2e8546e09353d5ab1d767e97c",
+              "size": 6815904
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 20,
+          "disk_mb": 4,
+          "manifest": {
+            "url": "https://github.com/miraassist/mira-techo5/releases/download/v0.3.0/addon.json",
+            "sha256": "a9076d32e396f62f759dde023472f78fbd4afd0c328f7be86ff3e20674d48fcd",
+            "size": 788
+          },
+          "drawer": false,
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "events",
+            "keepawake",
+            "screen",
+            "screen.full",
+            "sound"
+          ],
+          "commands": [
+            "cook",
+            "cook_end"
           ]
         }
       ]
