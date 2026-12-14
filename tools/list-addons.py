@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write docs/add-ons.md, the list of add-ons the catalog offers, from catalog.json.
 
-Each add-on that is not withdrawn is listed with its newest version that is not withdrawn: its name,
+Add-ons are grouped by what they do (GROUP_OF below). Each add-on that is not withdrawn is listed with its newest version that is not withdrawn: its name,
 summary, the oldest TECHO5 it runs on for each device family, the boards it is limited to if any, and
 links. The page is generated: edit catalog.json and run this, never the page by hand.
 
@@ -27,60 +27,130 @@ BOARDS = {
 }
 
 
-def cell(text):
-    return str(text).replace("|", "\\|").replace("\n", " ")
+# Which group each add-on is listed under, by catalog id. An id missing here goes under "More" and the
+# script warns, so give every new listing a group here. Groups show in this order.
+GROUPS = [
+    ("Music and media", "Music, video, browsing and games."),
+    ("Voice and assistants", "Add-ons that work with voice searches and assistants."),
+    ("Screen looks (skins, turn animations, faces)", "How the screen and light ring look, including while the assistant listens and replies."),
+    ("Home and dashboards", "Pages for the screen that show what is going on at home."),
+    ("Sound", "How the speaker sounds."),
+    ("Tools", "Networking and other helpers."),
+    ("More", "Add-ons not sorted into a group yet."),
+]
+GROUP_OF = {
+    "techo5-plex": "Music and media",
+    "techo5-browser": "Music and media",
+    "techo5-games": "Music and media",
+    "techo5-vass": "Voice and assistants",
+    "techo5-mira": "Voice and assistants",
+    "techo5-turn-pulse": "Screen looks (skins, turn animations, faces)",
+    "techo5-turn-faces": "Screen looks (skins, turn animations, faces)",
+    "techo5-turn-mochi": "Screen looks (skins, turn animations, faces)",
+    "techo5-turn-jarvis": "Screen looks (skins, turn animations, faces)",
+    "techo5-hud": "Screen looks (skins, turn animations, faces)",
+    "techo5-jarvis": "Screen looks (skins, turn animations, faces)",
+    "techo5-skin-harbor": "Screen looks (skins, turn animations, faces)",
+    "techo5-weather": "Home and dashboards",
+    "techo5-mealie": "Home and dashboards",
+    "techo5-eq": "Sound",
+    "techo5-netbird": "Tools",
+}
+
+
+def anchor(title):
+    """GitHub's heading anchor: lower case, punctuation dropped, spaces to dashes."""
+    keep = "".join(c for c in title.lower() if c.isalnum() or c in " -")
+    return keep.replace(" ", "-")
+
+
+def entry(a):
+    """The markdown lines for one add-on, or None if it has no live version."""
+    live = [v for v in a["versions"] if not v.get("withdrawn")]
+    if not live:
+        return None
+    # Each device family is listed with the newest version that runs on it: an add-on may list a
+    # newer version for one family only (Mid EQ 0.1.1, the Dots' build) while the others stay on
+    # an older one.
+    newest = {}
+    for v in live:
+        for key, _, _ in FAMILIES:
+            if key in (v.get("min_techo5") or {}):
+                newest[key] = v
+    v = live[-1]
+    runs, shown = [], []
+    for key, name, build in FAMILIES:
+        if key not in newest:
+            continue
+        fv = newest[key]
+        runs.append(f"{name} ({build} {fv['min_techo5'][key]}+)")
+        if fv["version"] not in shown:
+            shown.append(fv["version"])
+    if len(shown) > 1:
+        version = "; ".join(
+            f"{ver} ({', '.join(name for key, name, _ in FAMILIES if key in newest and newest[key]['version'] == ver)})"
+            for ver in shown)
+    else:
+        version = shown[0] if shown else v["version"]
+    lines = [f"### {a['name']}", "", a.get("summary", ""), ""]
+    line = "**Runs on:** " + " · ".join(runs) if runs else "**Runs on:** see the device's Add-ons card"
+    if v.get("boards"):
+        line += " · only " + ", ".join(BOARDS.get(b, b) for b in v["boards"])
+    lines.append(line + "  ")
+    lines.append(f"**Version:** {version}" + (f" · **By:** {a['author']}" if a.get("author") else "") + "  ")
+    repo = a.get("repo", "")
+    links = []
+    if repo:
+        links.append(f"[Source]({repo})")
+    if a.get("page") and a["page"] != repo:
+        links.append(f"[Readme]({a['page']})")
+    if links:
+        lines.append("**Links:** " + " · ".join(links))
+    lines.append("")
+    return lines
 
 
 def render(catalog):
+    grouped = {name: [] for name, _ in GROUPS}
+    for a in catalog["addons"]:
+        if a.get("withdrawn"):
+            continue
+        body = entry(a)
+        if body is None:
+            continue
+        g = GROUP_OF.get(a["id"])
+        if g not in grouped:
+            print(f"warning: add-on {a['id']} has no group in GROUP_OF (tools/list-addons.py); listed under More",
+                  file=sys.stderr)
+            g = "More"
+        grouped[g].append(body)
     out = [
         "# Available add-ons",
         "",
         "<!-- Generated by tools/list-addons.py from catalog.json; do not edit by hand. -->",
         "",
-        "The add-ons TECHO5's catalog offers now, at their newest version. Install one from the device's",
-        "setup page: **System > Add-ons**. A device lists only those its model and TECHO5 version can run.",
+        "Add-ons are extra programs and looks that people make for TECHO5 devices. They are made and kept by",
+        "their authors, and each was looked over before it was listed here.",
         "",
-        f"Catalog serial {catalog['serial']}.",
+        "**To install one:** open the device's setup page and go to **System > Add-ons**. A device lists only",
+        "the add-ons its model and TECHO5 version can run, so one below may not show on yours.",
         "",
-        "| Add-on | What it does | Version | Runs on | Source |",
-        "|---|---|---|---|---|",
+        f"Catalog serial {catalog['serial']}. Each add-on is shown at its newest version.",
+        "",
+        "## Contents",
+        "",
     ]
-    for a in catalog["addons"]:
-        if a.get("withdrawn"):
+    for name, _ in GROUPS:
+        if grouped[name]:
+            out.append(f"- [{name}](#{anchor(name)}) ({len(grouped[name])})")
+    out.append("")
+    for name, blurb in GROUPS:
+        if not grouped[name]:
             continue
-        live = [v for v in a["versions"] if not v.get("withdrawn")]
-        if not live:
-            continue
-        # Each device family is listed with the newest version that runs on it: an add-on may list a
-        # newer version for one family only (Mid EQ 0.1.1, the Dots' build) while the others stay on
-        # an older one.
-        newest = {}
-        for v in live:
-            for key, _, _ in FAMILIES:
-                if key in (v.get("min_techo5") or {}):
-                    newest[key] = v
-        v = live[-1]
-        runs, shown = [], []
-        for key, name, build in FAMILIES:
-            if key not in newest:
-                continue
-            fv = newest[key]
-            runs.append(f"{name} ({build} {fv['min_techo5'][key]}+)")
-            if fv["version"] not in shown:
-                shown.append(fv["version"])
-        if v.get("boards"):
-            runs.append("only " + ", ".join(BOARDS.get(b, b) for b in v["boards"]))
-        if len(shown) > 1:
-            version = "; ".join(
-                f"{ver} ({', '.join(name for key, name, _ in FAMILIES if key in newest and newest[key]['version'] == ver)})"
-                for ver in shown)
-        else:
-            version = shown[0] if shown else v["version"]
-        repo = a.get("repo", "")
-        source = f"[{repo.rsplit('/', 1)[-1]}]({a.get('page') or repo})" if repo else ""
-        out.append(f"| **{cell(a['name'])}** | {cell(a.get('summary', ''))} | {cell(version)} | "
-                   f"{cell('; '.join(runs))} | {source} |")
-    out += ["", "How an add-on gets listed: [the README](../README.md#for-authors-getting-an-add-on-listed).", ""]
+        out += [f"## {name}", "", blurb, ""]
+        for body in grouped[name]:
+            out += body
+    out += ["How an add-on gets listed: [the README](../README.md#for-authors-getting-an-add-on-listed).", ""]
     return "\n".join(out)
 
 

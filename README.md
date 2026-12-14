@@ -4,7 +4,7 @@ This repository is the source of [TECHO5](https://github.com/HuskerMinion/techo5
 [`catalog.json`](catalog.json): the list of add-ons that were looked over and can be installed from a
 device's setup page.
 
-**[Available add-ons](docs/add-ons.md)**: what the catalog offers now, with what each does and which
+**Browse the available add-ons: [docs/add-ons.md](docs/add-ons.md)**. What the catalog offers now, with what each does and which
 devices it runs on.
 
 A device installs only what this catalog lists, and believes the catalog only with its signature. The
