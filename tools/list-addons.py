@@ -51,14 +51,34 @@ def render(catalog):
         live = [v for v in a["versions"] if not v.get("withdrawn")]
         if not live:
             continue
+        # Each device family is listed with the newest version that runs on it: an add-on may list a
+        # newer version for one family only (Mid EQ 0.1.1, the Dots' build) while the others stay on
+        # an older one.
+        newest = {}
+        for v in live:
+            for key, _, _ in FAMILIES:
+                if key in (v.get("min_techo5") or {}):
+                    newest[key] = v
         v = live[-1]
-        mins = v.get("min_techo5") or {}
-        runs = [f"{name} ({build} {mins[key]}+)" for key, name, build in FAMILIES if key in mins]
+        runs, shown = [], []
+        for key, name, build in FAMILIES:
+            if key not in newest:
+                continue
+            fv = newest[key]
+            runs.append(f"{name} ({build} {fv['min_techo5'][key]}+)")
+            if fv["version"] not in shown:
+                shown.append(fv["version"])
         if v.get("boards"):
             runs.append("only " + ", ".join(BOARDS.get(b, b) for b in v["boards"]))
+        if len(shown) > 1:
+            version = "; ".join(
+                f"{ver} ({', '.join(name for key, name, _ in FAMILIES if key in newest and newest[key]['version'] == ver)})"
+                for ver in shown)
+        else:
+            version = shown[0] if shown else v["version"]
         repo = a.get("repo", "")
         source = f"[{repo.rsplit('/', 1)[-1]}]({a.get('page') or repo})" if repo else ""
-        out.append(f"| **{cell(a['name'])}** | {cell(a.get('summary', ''))} | {cell(v['version'])} | "
+        out.append(f"| **{cell(a['name'])}** | {cell(a.get('summary', ''))} | {cell(version)} | "
                    f"{cell('; '.join(runs))} | {source} |")
     out += ["", "How an add-on gets listed: [the README](../README.md#for-authors-getting-an-add-on-listed).", ""]
     return "\n".join(out)

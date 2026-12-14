@@ -5,7 +5,7 @@
 The add-ons TECHO5's catalog offers now, at their newest version. Install one from the device's
 setup page: **System > Add-ons**. A device lists only those its model and TECHO5 version can run.
 
-Catalog serial 21.
+Catalog serial 22.
 
 | Add-on | What it does | Version | Runs on | Source |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@ Catalog serial 21.
 | **Mochi** | A little rice cake on the turn screen that listens, thinks, bounces through its reply and reacts to how the conversation ends. | 0.2.0 | Echo Show (TECHO5 v1.6.63+) | [HeyMochi-](https://github.com/bitvive/HeyMochi-#readme) |
 | **Harbor** | A screen skin: slate water at dusk behind the screen and frosted cards like wet stone with a brass edge. The sample for add-on skins. | 0.1.0 | Echo Show (TECHO5 v1.6.67+) | [techo5-skin-harbor](https://github.com/HuskerMinion/techo5-skin-harbor#readme) |
 | **Jarvis** | A light ring look for voice turns on the Dots: an ice-cyan scanner while listening, gold orbits while thinking, an ice-cyan standing wave while replying. | 0.1.0 | Echo Dot (TECHO5 Dot v1.0.90+) | [techo5-turn-jarvis](https://github.com/Binaryman1979/techo5-turn-jarvis#readme) |
-| **Mid EQ** | Three mid EQ bands between Bass and Treble (500 Hz, 1.2 kHz, 3 kHz, -6 to +6 dB), as Home Assistant numbers and a page on the screen. Idea and bands by gitze. | 0.1.0 | Echo Show (TECHO5 v1.6.69+); Echo Spot (TECHO5 Spot v1.4.69+) | [techo5-eq](https://github.com/HuskerMinion/techo5-eq#readme) |
+| **Mid EQ** | Three mid EQ bands between Bass and Treble (500 Hz, 1.2 kHz, 3 kHz, -6 to +6 dB), as Home Assistant numbers, with a page on the Shows and the Spot. Idea and bands by gitze. | 0.1.0 (Echo Show, Echo Spot); 0.1.1 (Echo Dot) | Echo Show (TECHO5 v1.6.69+); Echo Spot (TECHO5 Spot v1.4.69+); Echo Dot (TECHO5 Dot v1.0.96+) | [techo5-eq](https://github.com/HuskerMinion/techo5-eq#readme) |
 | **Jarvis HUD** | A heads-up display look for the Shows: the Jarvis skin, and a turn screen with a ring that listens, thinks and answers. | 0.2.0 | Echo Show (TECHO5 v1.6.67+) | [techo5-jarvis](https://github.com/kewe87/techo5-jarvis#readme) |
 | **Mira for TECHO5** | While Mira cooks with you, the screen shows the recipe: the current step, the servings and the ingredients, with Back, End and Next to tap. | 0.3.0 | Echo Show (TECHO5 v1.6.65+) | [mira-techo5](https://github.com/miraassist/mira-techo5#readme) |
 

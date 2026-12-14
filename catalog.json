@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 21,
+  "serial": 22,
   "addons": [
     {
       "id": "techo5-plex",
@@ -1911,7 +1911,7 @@
       "id": "techo5-eq",
       "name": "Mid EQ",
       "author": "HuskerMinion",
-      "summary": "Three mid EQ bands between Bass and Treble (500 Hz, 1.2 kHz, 3 kHz, -6 to +6 dB), as Home Assistant numbers and a page on the screen. Idea and bands by gitze.",
+      "summary": "Three mid EQ bands between Bass and Treble (500 Hz, 1.2 kHz, 3 kHz, -6 to +6 dB), as Home Assistant numbers, with a page on the Shows and the Spot. Idea and bands by gitze.",
       "repo": "https://github.com/HuskerMinion/techo5-eq",
       "page": "https://github.com/HuskerMinion/techo5-eq#readme",
       "versions": [
@@ -1951,6 +1951,47 @@
           "capabilities": [
             "entities",
             "screen",
+            "sound.tone"
+          ],
+          "entities": [
+            "number.low_mid",
+            "number.mid",
+            "number.high_mid"
+          ]
+        },
+        {
+          "version": "0.1.1",
+          "requires": [
+            "api1",
+            "sound1"
+          ],
+          "min_techo5": {
+            "dot": "v1.0.96"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-eq/releases/download/v0.1.1/techo5-eq-arm",
+              "sha256": "4f8cc74376a51b1e18dffbd5ddc0be89a5219a85202808665f6d9989990537e3",
+              "size": 3801248
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-eq/releases/download/v0.1.1/techo5-eq-arm64",
+              "sha256": "4ea7fafc62314a04d966038620ebf17ee93757ac132243032fdddebfff5fa2fd",
+              "size": 3735712
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 16,
+          "disk_mb": 8,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-eq/releases/download/v0.1.1/addon-dot.json",
+            "sha256": "4e83b1c0207ea807ec33845a9ac3c638ebdb5e926e570d1cf2045c7082bdc075",
+            "size": 817
+          },
+          "api": 1,
+          "capabilities": [
+            "entities",
             "sound.tone"
           ],
           "entities": [
