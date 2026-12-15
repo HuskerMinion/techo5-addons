@@ -8,7 +8,7 @@ their authors, and each was looked over before it was listed here.
 **To install one:** open the device's setup page and go to **System > Add-ons**. A device lists only
 the add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 22. Each add-on is shown at its newest version.
+Catalog serial 23. Each add-on is shown at its newest version.
 
 ## Contents
 
@@ -168,7 +168,7 @@ Networking and other helpers.
 Puts the device on your NetBird mesh, with NetBird's own client, so you reach it from anywhere on your network.
 
 **Runs on:** Echo Show (TECHO5 v1.6.53+) · Echo Spot (TECHO5 Spot v1.4.53+) · only Show 5 2nd gen, Show 5 1st gen, Show 8 1st gen, Show 8 2nd gen, Echo Spot  
-**Version:** 0.2.2 · **By:** tioan  
+**Version:** 0.3.0 · **By:** tioan  
 **Links:** [Source](https://github.com/tioan/techo5-netbird) · [Readme](https://github.com/tioan/techo5-netbird#readme)
 
 How an add-on gets listed: [the README](../README.md#for-authors-getting-an-add-on-listed).

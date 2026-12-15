@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 22,
+  "serial": 23,
   "addons": [
     {
       "id": "techo5-plex",
@@ -412,6 +412,62 @@
           "manifest": {
             "url": "https://github.com/tioan/techo5-netbird/releases/download/v0.2.2/addon.json",
             "sha256": "2e6095d27a0b06329a3fa790137cff66ea646fd1bce5a33a377e3c205ff57746",
+            "size": 185
+          },
+          "ports": [],
+          "root": true,
+          "memory_mb": 120,
+          "disk_mb": 64
+        },
+        {
+          "version": "0.3.0",
+          "requires": [
+            "files"
+          ],
+          "min_techo5": {
+            "show": "v1.6.53",
+            "spot": "v1.4.53"
+          },
+          "boards": [
+            "cronos",
+            "checkers",
+            "crown",
+            "athena",
+            "rook"
+          ],
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/tioan/techo5-netbird/releases/download/v0.3.0/techo5-netbird-arm",
+              "sha256": "0332124f794f9968fc46f5ba9807eec94ae64d69c0e66cdaa3680b5c33624fdd",
+              "size": 6553762
+            },
+            "arm64": {
+              "url": "https://github.com/tioan/techo5-netbird/releases/download/v0.3.0/techo5-netbird-arm64",
+              "sha256": "68b3ad0b908554c7bbd8ab936a81f2b22c5cce1d38c5c272d8cc1e17a94f6ca5",
+              "size": 6226082
+            }
+          },
+          "files": {
+            "arm": [
+              {
+                "name": "netbird.tar.gz",
+                "url": "https://github.com/netbirdio/netbird/releases/download/v0.85.1/netbird_0.85.1_linux_arm64.tar.gz",
+                "sha256": "5596f95dad42fbfe95520f467620a3a34fe32656f8b4b79b79fe2be6fb015866",
+                "size": 15189900
+              }
+            ],
+            "arm64": [
+              {
+                "name": "netbird.tar.gz",
+                "url": "https://github.com/netbirdio/netbird/releases/download/v0.85.1/netbird_0.85.1_linux_arm64.tar.gz",
+                "sha256": "5596f95dad42fbfe95520f467620a3a34fe32656f8b4b79b79fe2be6fb015866",
+                "size": 15189900
+              }
+            ]
+          },
+          "manifest": {
+            "url": "https://github.com/tioan/techo5-netbird/releases/download/v0.3.0/addon.json",
+            "sha256": "f2c4d84a8ad054d59fc0ab008a6cc1531d98e110a149edc013300b21a7fa6c84",
             "size": 185
           },
           "ports": [],
