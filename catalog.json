@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 25,
+  "serial": 26,
   "addons": [
     {
       "id": "techo5-plex",
@@ -2288,6 +2288,64 @@
           "manifest": {
             "url": "https://github.com/HuskerMinion/techo5-radio/releases/download/v0.1.0/addon.json",
             "sha256": "a1c08ced5f0d4e403f0ba73845edc30e8e8c846727c51ae569b4624af2703479",
+            "size": 3023
+          },
+          "api": 1,
+          "looks": true,
+          "capabilities": [
+            "commands",
+            "library.read",
+            "media",
+            "radio.control",
+            "screen",
+            "screen.face",
+            "settings"
+          ],
+          "libraries": [
+            {
+              "id": "themes",
+              "for": "Custom radio themes (theme.json and PNG or JPEG images)"
+            }
+          ],
+          "commands": [
+            "play",
+            "stop"
+          ],
+          "icon": "mdi:radio"
+        },
+        {
+          "version": "0.2.0",
+          "requires": [
+            "api1",
+            "screen1",
+            "face1",
+            "look1",
+            "radio1",
+            "library1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.79",
+            "spot": "v1.4.79"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-radio/releases/download/v0.2.0/techo5-radio-arm",
+              "sha256": "00557964651aede32e9312f633e452f065da343b569685c7568310280c08e9bf",
+              "size": 7012512
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-radio/releases/download/v0.2.0/techo5-radio-arm64",
+              "sha256": "52a007834758aa18ea83c1bda9f366301095935b1200c732bf614dc3c5043fa0",
+              "size": 6946976
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 32,
+          "disk_mb": 8,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-radio/releases/download/v0.2.0/addon.json",
+            "sha256": "a6cc11a9b446f98cb7f01868c02e8ea5d8d26f3f54ed375b7e977d3fd837b0d9",
             "size": 3023
           },
           "api": 1,

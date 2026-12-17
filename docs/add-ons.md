@@ -8,7 +8,7 @@ their authors, and each was looked over before it was listed here.
 **To install one:** open the device's setup page and go to **System > Add-ons**. A device lists only
 the add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 25. Each add-on is shown at its newest version.
+Catalog serial 26. Each add-on is shown at its newest version.
 
 ## Contents
 
@@ -52,7 +52,7 @@ Plays old games full screen with RetroArch (Commodore 64, NES, Game Boy, Game Bo
 A radio as the home screen: a rendered dial, push-button, jukebox or treehouse radio, or one of your own, playing your stations with a tap.
 
 **Runs on:** Echo Show (TECHO5 v1.6.79+) · Echo Spot (TECHO5 Spot v1.4.79+)  
-**Version:** 0.1.0 · **By:** HuskerMinion  
+**Version:** 0.2.0 · **By:** HuskerMinion  
 **Links:** [Source](https://github.com/HuskerMinion/techo5-radio) · [Readme](https://github.com/HuskerMinion/techo5-radio#readme)
 
 ## Voice and assistants
