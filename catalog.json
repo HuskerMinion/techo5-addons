@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 28,
+  "serial": 29,
   "addons": [
     {
       "id": "techo5-plex",
@@ -2460,6 +2460,53 @@
             "screen.face",
             "timers",
             "voice.events"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "techo5-opentodo",
+      "name": "OpenTodo",
+      "author": "tioan",
+      "summary": "OpenTodo's Today, Inbox and projects on a page of their own, with a Done button for each task, and what is due today in a card over the clock.",
+      "repo": "https://github.com/tioan/techo5-opentodo",
+      "page": "https://github.com/tioan/techo5-opentodo#readme",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "requires": [
+            "api1",
+            "screen1",
+            "card1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.67"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/tioan/techo5-opentodo/releases/download/v0.1.0/techo5-opentodo-arm",
+              "sha256": "f09dc9e64d56d850f3ae42c34640e0e53035c8bb846b71228f902f7f6ca506bc",
+              "size": 7798944
+            },
+            "arm64": {
+              "url": "https://github.com/tioan/techo5-opentodo/releases/download/v0.1.0/techo5-opentodo-arm64",
+              "sha256": "7b96bdbf12e0116c76ae2921e707e3bc50dcbd56fb4005506631a5720c069087",
+              "size": 7340192
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 20,
+          "disk_mb": 4,
+          "manifest": {
+            "url": "https://github.com/tioan/techo5-opentodo/releases/download/v0.1.0/addon.json",
+            "sha256": "d2f89a2dba734401fccc3dee2fa78767dad5ce4f92126e00df928bf62e311094",
+            "size": 946
+          },
+          "api": 1,
+          "capabilities": [
+            "settings",
+            "screen"
           ]
         }
       ]
