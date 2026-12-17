@@ -52,6 +52,7 @@ GROUP_OF = {
     "techo5-hud": "Screen looks (skins, turn animations, faces)",
     "techo5-jarvis": "Screen looks (skins, turn animations, faces)",
     "techo5-skin-harbor": "Screen looks (skins, turn animations, faces)",
+    "techo5-cat": "Screen looks (skins, turn animations, faces)",
     "techo5-weather": "Home and dashboards",
     "techo5-mealie": "Home and dashboards",
     "techo5-opentodo": "Home and dashboards",

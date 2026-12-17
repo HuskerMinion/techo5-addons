@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 29,
+  "serial": 30,
   "addons": [
     {
       "id": "techo5-plex",
@@ -2507,6 +2507,65 @@
           "capabilities": [
             "settings",
             "screen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "techo5-cat",
+      "name": "Cat",
+      "author": "melalj",
+      "summary": "A green pixel cat on the Show's turn screen that listens, thinks and answers, with the words heard and the reply in speech bubbles.",
+      "repo": "https://github.com/melalj/techo5-cat",
+      "page": "https://github.com/melalj/techo5-cat#readme",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "requires": [
+            "api1",
+            "screen1",
+            "voice1",
+            "turn1",
+            "page1",
+            "look1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.69"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/melalj/techo5-cat/releases/download/v0.1.0/techo5-cat-arm",
+              "sha256": "f631818ab975c43c16b5fcdd809995a62e08c034682262b1306e88289a1ebf33",
+              "size": 3866784
+            },
+            "arm64": {
+              "url": "https://github.com/melalj/techo5-cat/releases/download/v0.1.0/techo5-cat-arm64",
+              "sha256": "6227a4dad31d1c4eef62ab27a5ceecdf8a5d4f6938e0ad20b015c6d87b799409",
+              "size": 3801248
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 30,
+          "disk_mb": 4,
+          "manifest": {
+            "url": "https://github.com/melalj/techo5-cat/releases/download/v0.1.0/addon.json",
+            "sha256": "04a9785c06b62d6c9606bd8647d68be3a5f37e461bd78f04e68ea9e22121900e",
+            "size": 325
+          },
+          "drawer": false,
+          "looks": true,
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "screen",
+            "screen.full",
+            "turn.style",
+            "voice.events",
+            "voice.transcripts"
+          ],
+          "commands": [
+            "show"
           ]
         }
       ]

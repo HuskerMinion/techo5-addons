@@ -8,13 +8,13 @@ their authors, and each was looked over before it was listed here.
 **To install one:** open the device's setup page and go to **System > Add-ons**. A device lists only
 the add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 29. Each add-on is shown at its newest version.
+Catalog serial 30. Each add-on is shown at its newest version.
 
 ## Contents
 
 - [Music and media](#music-and-media) (4)
 - [Voice and assistants](#voice-and-assistants) (2)
-- [Screen looks (skins, turn animations, faces)](#screen-looks-skins-turn-animations-faces) (8)
+- [Screen looks (skins, turn animations, faces)](#screen-looks-skins-turn-animations-faces) (9)
 - [Home and dashboards](#home-and-dashboards) (3)
 - [Sound](#sound) (1)
 - [Tools](#tools) (1)
@@ -142,6 +142,14 @@ Offline 1- and 5-minute touch timers with an optional home face showing local vo
 **Runs on:** Echo Show (TECHO5 v1.6.76+)  
 **Version:** 0.2.0 · **By:** rich91080  
 **Links:** [Source](https://github.com/rich91080/echo-offline-timer) · [Readme](https://github.com/rich91080/echo-offline-timer#readme)
+
+### Cat
+
+A green pixel cat on the Show's turn screen that listens, thinks and answers, with the words heard and the reply in speech bubbles.
+
+**Runs on:** Echo Show (TECHO5 v1.6.69+)  
+**Version:** 0.1.0 · **By:** melalj  
+**Links:** [Source](https://github.com/melalj/techo5-cat) · [Readme](https://github.com/melalj/techo5-cat#readme)
 
 ## Home and dashboards
 
