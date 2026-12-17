@@ -8,7 +8,7 @@ their authors, and each was looked over before it was listed here.
 **To install one:** open the device's setup page and go to **System > Add-ons**. A device lists only
 the add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 27. Each add-on is shown at its newest version.
+Catalog serial 28. Each add-on is shown at its newest version.
 
 ## Contents
 
@@ -72,7 +72,7 @@ A vass search that could be several videos goes on the screen as a list, and a t
 While Mira cooks with you, the screen shows the recipe: the current step, the servings and the ingredients, with Back, End and Next to tap.
 
 **Runs on:** Echo Show (TECHO5 v1.6.65+)  
-**Version:** 0.3.0 · **By:** miraassist  
+**Version:** 0.4.0 · **By:** miraassist  
 **Links:** [Source](https://github.com/miraassist/mira-techo5) · [Readme](https://github.com/miraassist/mira-techo5#readme)
 
 ## Screen looks (skins, turn animations, faces)

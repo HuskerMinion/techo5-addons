@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 27,
+  "serial": 28,
   "addons": [
     {
       "id": "techo5-plex",
@@ -2228,6 +2228,52 @@
           "manifest": {
             "url": "https://github.com/miraassist/mira-techo5/releases/download/v0.3.0/addon.json",
             "sha256": "a9076d32e396f62f759dde023472f78fbd4afd0c328f7be86ff3e20674d48fcd",
+            "size": 788
+          },
+          "drawer": false,
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "events",
+            "keepawake",
+            "screen",
+            "screen.full",
+            "sound"
+          ],
+          "commands": [
+            "cook",
+            "cook_end"
+          ]
+        },
+        {
+          "version": "0.4.0",
+          "requires": [
+            "api1",
+            "screen1",
+            "page1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.65"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/miraassist/mira-techo5/releases/download/v0.4.0/techo5-mira-arm",
+              "sha256": "0f9289a6fb59bfa08b704493ce0b67ccddda346529712c55356f23e18116c196",
+              "size": 7274656
+            },
+            "arm64": {
+              "url": "https://github.com/miraassist/mira-techo5/releases/download/v0.4.0/techo5-mira-arm64",
+              "sha256": "a0f36dd583a24ccc858173a5da0052fc22378054c6ee3ad3b039422fcdf26e57",
+              "size": 6815904
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 20,
+          "disk_mb": 4,
+          "manifest": {
+            "url": "https://github.com/miraassist/mira-techo5/releases/download/v0.4.0/addon.json",
+            "sha256": "aea93925267d5a0cc09858b7d6024f76069c89e74a3decf32a527d2090bb3207",
             "size": 788
           },
           "drawer": false,
