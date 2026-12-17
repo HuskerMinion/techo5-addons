@@ -8,13 +8,13 @@ their authors, and each was looked over before it was listed here.
 **To install one:** open the device's setup page and go to **System > Add-ons**. A device lists only
 the add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 26. Each add-on is shown at its newest version.
+Catalog serial 27. Each add-on is shown at its newest version.
 
 ## Contents
 
 - [Music and media](#music-and-media) (4)
 - [Voice and assistants](#voice-and-assistants) (2)
-- [Screen looks (skins, turn animations, faces)](#screen-looks-skins-turn-animations-faces) (7)
+- [Screen looks (skins, turn animations, faces)](#screen-looks-skins-turn-animations-faces) (8)
 - [Home and dashboards](#home-and-dashboards) (2)
 - [Sound](#sound) (1)
 - [Tools](#tools) (1)
@@ -134,6 +134,14 @@ A heads-up display look for the Shows: the Jarvis skin, and a turn screen with a
 **Runs on:** Echo Show (TECHO5 v1.6.67+)  
 **Version:** 0.2.0 · **By:** kewe87  
 **Links:** [Source](https://github.com/kewe87/techo5-jarvis) · [Readme](https://github.com/kewe87/techo5-jarvis#readme)
+
+### Echo offline face + touch timers
+
+Offline 1- and 5-minute touch timers with an optional home face showing local voice phases only.
+
+**Runs on:** Echo Show (TECHO5 v1.6.76+)  
+**Version:** 0.2.0 · **By:** rich91080  
+**Links:** [Source](https://github.com/rich91080/echo-offline-timer) · [Readme](https://github.com/rich91080/echo-offline-timer#readme)
 
 ## Home and dashboards
 

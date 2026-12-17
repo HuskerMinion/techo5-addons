@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 26,
+  "serial": 27,
   "addons": [
     {
       "id": "techo5-plex",
@@ -2370,6 +2370,51 @@
             "stop"
           ],
           "icon": "mdi:radio"
+        }
+      ]
+    },
+    {
+      "id": "echo-offline-timer",
+      "name": "Echo offline face + touch timers",
+      "author": "rich91080",
+      "summary": "Offline 1- and 5-minute touch timers with an optional home face showing local voice phases only.",
+      "repo": "https://github.com/rich91080/echo-offline-timer",
+      "page": "https://github.com/rich91080/echo-offline-timer#readme",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "requires": [
+            "api1",
+            "screen1",
+            "voice1",
+            "face1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.76"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/rich91080/echo-offline-timer/releases/download/v0.2.0/echo-offline-timer-arm",
+              "sha256": "520526fff16bcfef6fb35650daf35d9bb34866790d5794087dbd7ccf4a5cab40",
+              "size": 5482230
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 32,
+          "disk_mb": 6,
+          "manifest": {
+            "url": "https://github.com/rich91080/echo-offline-timer/releases/download/v0.2.0/addon.json",
+            "sha256": "6b8cfd081a8f309e635b685790f04b883c1b2a57f1c1c2ab08826d1808e71b99",
+            "size": 194
+          },
+          "api": 1,
+          "capabilities": [
+            "screen",
+            "screen.face",
+            "timers",
+            "voice.events"
+          ]
         }
       ]
     }
