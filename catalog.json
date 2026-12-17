@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 24,
+  "serial": 25,
   "addons": [
     {
       "id": "techo5-plex",
@@ -2244,6 +2244,74 @@
             "cook",
             "cook_end"
           ]
+        }
+      ]
+    },
+    {
+      "id": "techo5-radio",
+      "name": "Radio",
+      "author": "HuskerMinion",
+      "summary": "A radio as the home screen: a rendered dial, push-button, jukebox or treehouse radio, or one of your own, playing your stations with a tap.",
+      "repo": "https://github.com/HuskerMinion/techo5-radio",
+      "page": "https://github.com/HuskerMinion/techo5-radio#readme",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "requires": [
+            "api1",
+            "screen1",
+            "face1",
+            "look1",
+            "radio1",
+            "library1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.79",
+            "spot": "v1.4.79"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-radio/releases/download/v0.1.0/techo5-radio-arm",
+              "sha256": "418aa3f35b622ed22e1cb947f9f437aceeea9b56a277d26692a5a335f260f7db",
+              "size": 7012512
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-radio/releases/download/v0.1.0/techo5-radio-arm64",
+              "sha256": "4af9b079a7929adf17d09cf31cdf2210e6df249b2a7a53aa6265b356593be019",
+              "size": 6881440
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 32,
+          "disk_mb": 8,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-radio/releases/download/v0.1.0/addon.json",
+            "sha256": "a1c08ced5f0d4e403f0ba73845edc30e8e8c846727c51ae569b4624af2703479",
+            "size": 3023
+          },
+          "api": 1,
+          "looks": true,
+          "capabilities": [
+            "commands",
+            "library.read",
+            "media",
+            "radio.control",
+            "screen",
+            "screen.face",
+            "settings"
+          ],
+          "libraries": [
+            {
+              "id": "themes",
+              "for": "Custom radio themes (theme.json and PNG or JPEG images)"
+            }
+          ],
+          "commands": [
+            "play",
+            "stop"
+          ],
+          "icon": "mdi:radio"
         }
       ]
     }
