@@ -8,7 +8,7 @@ their authors, and each was looked over before it was listed here.
 **To install one:** open the device's setup page and go to **System > Add-ons**. A device lists only
 the add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 30. Each add-on is shown at its newest version.
+Catalog serial 31. Each add-on is shown at its newest version.
 
 ## Contents
 
@@ -176,7 +176,7 @@ Your Mealie shopping list, meal plan and recipes on the screen: check items off,
 OpenTodo's Today, Inbox and projects on a page of their own, with a Done button for each task, and what is due today in a card over the clock.
 
 **Runs on:** Echo Show (TECHO5 v1.6.67+)  
-**Version:** 0.1.0 · **By:** tioan  
+**Version:** 0.1.1 · **By:** tioan  
 **Links:** [Source](https://github.com/tioan/techo5-opentodo) · [Readme](https://github.com/tioan/techo5-opentodo#readme)
 
 ## Sound
