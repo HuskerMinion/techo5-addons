@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 31,
+  "serial": 32,
   "addons": [
     {
       "id": "techo5-plex",
@@ -2604,6 +2604,81 @@
           "commands": [
             "show"
           ]
+        }
+      ]
+    },
+    {
+      "id": "techo5-squeezelite",
+      "name": "Squeezelite",
+      "author": "gitze",
+      "summary": "Turns the device into a Lyrion Music Server player that plays in sync with your other players.",
+      "repo": "https://github.com/gitze/techo5-squeezelite",
+      "page": "https://github.com/gitze/techo5-squeezelite#readme",
+      "versions": [
+        {
+          "version": "0.6.1",
+          "requires": [
+            "files",
+            "api1",
+            "device1",
+            "volume1",
+            "audio1",
+            "category1",
+            "text1",
+            "place1"
+          ],
+          "min_techo5": {
+            "dot": "v1.0.107"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/gitze/techo5-squeezelite/releases/download/v0.6.1/techo5-squeezelite-arm",
+              "sha256": "221a4a82984ebfc98778cab9130da584e0ebf54b828c4997ddfbff312ae43ff5",
+              "size": 7274656
+            }
+          },
+          "files": {
+            "arm": [
+              {
+                "name": "player",
+                "url": "https://github.com/gitze/techo5-squeezelite/releases/download/v0.6.1/player",
+                "sha256": "faf883ab6bd4212a0845f186bf3207946aaad8495a1e08de1065077b2ec71495",
+                "size": 1368424
+              }
+            ]
+          },
+          "ports": [
+            {
+              "proto": "udp",
+              "port": 3484,
+              "why": "The Lyrion server's answer when the player looks for it (no server address set)."
+            }
+          ],
+          "root": false,
+          "memory_mb": 30,
+          "disk_mb": 9,
+          "manifest": {
+            "url": "https://github.com/gitze/techo5-squeezelite/releases/download/v0.6.1/addon.json",
+            "sha256": "fecd35c7b74662250802d1bcd509bfe910ef8f879335f661f0f25e50ac055a63",
+            "size": 1462
+          },
+          "api": 1,
+          "capabilities": [
+            "settings",
+            "entities",
+            "audio.play",
+            "volume.set",
+            "device.state"
+          ],
+          "entities": [
+            "switch.player",
+            "sensor.reached",
+            "text.text_server",
+            "text.text_name",
+            "sensor.output_delay",
+            "button.restart"
+          ],
+          "place": "playback"
         }
       ]
     }

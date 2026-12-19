@@ -8,11 +8,11 @@ their authors, and each was looked over before it was listed here.
 **To install one:** open the device's setup page and go to **System > Add-ons**. A device lists only
 the add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 31. Each add-on is shown at its newest version.
+Catalog serial 32. Each add-on is shown at its newest version.
 
 ## Contents
 
-- [Music and media](#music-and-media) (4)
+- [Music and media](#music-and-media) (5)
 - [Voice and assistants](#voice-and-assistants) (2)
 - [Screen looks (skins, turn animations, faces)](#screen-looks-skins-turn-animations-faces) (9)
 - [Home and dashboards](#home-and-dashboards) (3)
@@ -54,6 +54,14 @@ A radio as the home screen: a rendered dial, push-button, jukebox or treehouse r
 **Runs on:** Echo Show (TECHO5 v1.6.79+) · Echo Spot (TECHO5 Spot v1.4.79+)  
 **Version:** 0.2.0 · **By:** HuskerMinion  
 **Links:** [Source](https://github.com/HuskerMinion/techo5-radio) · [Readme](https://github.com/HuskerMinion/techo5-radio#readme)
+
+### Squeezelite
+
+Turns the device into a Lyrion Music Server player that plays in sync with your other players.
+
+**Runs on:** Echo Dot (TECHO5 Dot v1.0.107+)  
+**Version:** 0.6.1 · **By:** gitze  
+**Links:** [Source](https://github.com/gitze/techo5-squeezelite) · [Readme](https://github.com/gitze/techo5-squeezelite#readme)
 
 ## Voice and assistants
 

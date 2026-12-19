@@ -43,6 +43,7 @@ GROUP_OF = {
     "techo5-browser": "Music and media",
     "techo5-games": "Music and media",
     "techo5-radio": "Music and media",
+    "techo5-squeezelite": "Music and media",
     "techo5-vass": "Voice and assistants",
     "techo5-mira": "Voice and assistants",
     "techo5-turn-pulse": "Screen looks (skins, turn animations, faces)",
