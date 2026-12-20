@@ -8,7 +8,7 @@ their authors, and each was looked over before it was listed here.
 **To install one:** open the device's setup page and go to **System > Add-ons**. A device lists only
 the add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 32. Each add-on is shown at its newest version.
+Catalog serial 33. Each add-on is shown at its newest version.
 
 ## Contents
 
@@ -131,8 +131,8 @@ A screen skin: slate water at dusk behind the screen and frosted cards like wet 
 
 A light ring look for voice turns on the Dots: an ice-cyan scanner while listening, gold orbits while thinking, an ice-cyan standing wave while replying.
 
-**Runs on:** Echo Dot (TECHO5 Dot v1.0.90+)  
-**Version:** 0.1.0 · **By:** Binaryman1979  
+**Runs on:** Echo Dot (TECHO5 Dot v1.0.100+)  
+**Version:** 0.2.0 · **By:** Binaryman1979  
 **Links:** [Source](https://github.com/Binaryman1979/techo5-turn-jarvis) · [Readme](https://github.com/Binaryman1979/techo5-turn-jarvis#readme)
 
 ### Jarvis HUD

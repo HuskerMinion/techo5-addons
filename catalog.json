@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 32,
+  "serial": 33,
   "addons": [
     {
       "id": "techo5-plex",
@@ -1959,6 +1959,43 @@
           "api": 1,
           "capabilities": [
             "turn.style"
+          ]
+        },
+        {
+          "version": "0.2.0",
+          "requires": [
+            "api1",
+            "turn1",
+            "voice1"
+          ],
+          "min_techo5": {
+            "dot": "v1.0.100"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/Binaryman1979/techo5-turn-jarvis/releases/download/v0.2.0/techo5-turn-jarvis-arm",
+              "sha256": "08d9b3a0b275126af29f5378136cf24a07570b68b0f6d1d22d0ae6519a10a917",
+              "size": 3670176
+            },
+            "arm64": {
+              "url": "https://github.com/Binaryman1979/techo5-turn-jarvis/releases/download/v0.2.0/techo5-turn-jarvis-arm64",
+              "sha256": "583688558ec96eed376276a525d8b134d684e5e0f22ea39f2a2fa3bc6c444728",
+              "size": 3539104
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 8,
+          "disk_mb": 8,
+          "manifest": {
+            "url": "https://github.com/Binaryman1979/techo5-turn-jarvis/releases/download/v0.2.0/addon.json",
+            "sha256": "6adefd845abd1a405f9ae0eef7c097f0e8699438400b59613686bd29e82bee6e",
+            "size": 224
+          },
+          "api": 1,
+          "capabilities": [
+            "turn.style",
+            "voice.events"
           ]
         }
       ]
