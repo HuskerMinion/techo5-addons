@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 33,
+  "serial": 34,
   "addons": [
     {
       "id": "techo5-plex",
@@ -2498,6 +2498,43 @@
             "timers",
             "voice.events"
           ]
+        },
+        {
+          "version": "0.3.0",
+          "requires": [
+            "api1",
+            "screen1",
+            "voice1",
+            "face1",
+            "look1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.76"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/rich91080/echo-offline-timer/releases/download/v0.3.0/echo-offline-timer-arm",
+              "sha256": "bb37bde8d27071066ce59ded8afa51ee5f54602707162cc452ad529b723dac81",
+              "size": 5486343
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 32,
+          "disk_mb": 6,
+          "manifest": {
+            "url": "https://github.com/rich91080/echo-offline-timer/releases/download/v0.3.0/addon.json",
+            "sha256": "662ca4e981546324440b22ecf1207b50469e5afa22ca6f5d10a1d91d11157c62",
+            "size": 211
+          },
+          "api": 1,
+          "capabilities": [
+            "screen",
+            "screen.face",
+            "timers",
+            "voice.events"
+          ],
+          "looks": true
         }
       ]
     },
@@ -2575,6 +2612,43 @@
           "manifest": {
             "url": "https://github.com/tioan/techo5-opentodo/releases/download/v0.1.1/addon.json",
             "sha256": "44eafaea225a583a4d02c27019642d7020c76f2bce0e48e9ff3b2b641a437ce1",
+            "size": 946
+          },
+          "api": 1,
+          "capabilities": [
+            "settings",
+            "screen"
+          ]
+        },
+        {
+          "version": "0.2.0",
+          "requires": [
+            "api1",
+            "screen1",
+            "card1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.67"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/tioan/techo5-opentodo/releases/download/v0.2.0/techo5-opentodo-arm",
+              "sha256": "f988029f939e8e04266c72aa4690b866264d822c5232528e97c01ddf89bd4706",
+              "size": 7798944
+            },
+            "arm64": {
+              "url": "https://github.com/tioan/techo5-opentodo/releases/download/v0.2.0/techo5-opentodo-arm64",
+              "sha256": "c415c66c7437a24409fe02a18623ff8c7f70559aa0b5e8e0af141389db285c60",
+              "size": 7340192
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 20,
+          "disk_mb": 4,
+          "manifest": {
+            "url": "https://github.com/tioan/techo5-opentodo/releases/download/v0.2.0/addon.json",
+            "sha256": "13f8a5c8eb674e36f08b8d77237c317c6e42af4458416dbde3d8fec249a2382b",
             "size": 946
           },
           "api": 1,

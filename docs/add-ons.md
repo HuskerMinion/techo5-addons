@@ -8,7 +8,7 @@ their authors, and each was looked over before it was listed here.
 **To install one:** open the device's setup page and go to **System > Add-ons**. A device lists only
 the add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 33. Each add-on is shown at its newest version.
+Catalog serial 34. Each add-on is shown at its newest version.
 
 ## Contents
 
@@ -148,7 +148,7 @@ A heads-up display look for the Shows: the Jarvis skin, and a turn screen with a
 Offline 1- and 5-minute touch timers with an optional home face showing local voice phases only.
 
 **Runs on:** Echo Show (TECHO5 v1.6.76+)  
-**Version:** 0.2.0 · **By:** rich91080  
+**Version:** 0.3.0 · **By:** rich91080  
 **Links:** [Source](https://github.com/rich91080/echo-offline-timer) · [Readme](https://github.com/rich91080/echo-offline-timer#readme)
 
 ### Cat
@@ -184,7 +184,7 @@ Your Mealie shopping list, meal plan and recipes on the screen: check items off,
 OpenTodo's Today, Inbox and projects on a page of their own, with a Done button for each task, and what is due today in a card over the clock.
 
 **Runs on:** Echo Show (TECHO5 v1.6.67+)  
-**Version:** 0.1.1 · **By:** tioan  
+**Version:** 0.2.0 · **By:** tioan  
 **Links:** [Source](https://github.com/tioan/techo5-opentodo) · [Readme](https://github.com/tioan/techo5-opentodo#readme)
 
 ## Sound
