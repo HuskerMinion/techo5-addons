@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 34,
+  "serial": 35,
   "addons": [
     {
       "id": "techo5-plex",
@@ -2177,6 +2177,53 @@
             "number.mid",
             "number.high_mid"
           ]
+        },
+        {
+          "version": "0.1.4",
+          "requires": [
+            "api1",
+            "screen1",
+            "sound1",
+            "category1",
+            "place1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.80",
+            "spot": "v1.4.80"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-eq/releases/download/v0.1.4/techo5-eq-arm",
+              "sha256": "0178ac8d2a529e2ab79918d620cdb4cf7354c6c14e0934fa0461431020960e4a",
+              "size": 3801248
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-eq/releases/download/v0.1.4/techo5-eq-arm64",
+              "sha256": "e839b0e2b726c97cbd47fcf41a5818b996fbda51723d351e5c73fbcda77f8ff1",
+              "size": 3735712
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 16,
+          "disk_mb": 8,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-eq/releases/download/v0.1.4/addon.json",
+            "sha256": "cebfaff17c8ef7c418effe656355061cf6df612b37a54cda0478f543be76212c",
+            "size": 914
+          },
+          "api": 1,
+          "capabilities": [
+            "entities",
+            "screen",
+            "sound.tone"
+          ],
+          "entities": [
+            "number.low_mid",
+            "number.mid",
+            "number.high_mid"
+          ],
+          "place": "playback"
         }
       ]
     },
