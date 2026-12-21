@@ -8,7 +8,7 @@ their authors, and each was looked over before it was listed here.
 **To install one:** open the device's setup page and go to **System > Add-ons**. A device lists only
 the add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 35. Each add-on is shown at its newest version.
+Catalog serial 36. Each add-on is shown at its newest version.
 
 ## Contents
 
@@ -195,8 +195,8 @@ How the speaker sounds.
 
 Three mid EQ bands between Bass and Treble (500 Hz, 1.2 kHz, 3 kHz, -6 to +6 dB), as Home Assistant numbers, with a page on the Shows and the Spot. Idea and bands by gitze.
 
-**Runs on:** Echo Show (TECHO5 v1.6.80+) · Echo Spot (TECHO5 Spot v1.4.80+) · Echo Dot (TECHO5 Dot v1.0.96+)  
-**Version:** 0.1.4 (Echo Show, Echo Spot); 0.1.3 (Echo Dot) · **By:** HuskerMinion  
+**Runs on:** Echo Show (TECHO5 v1.6.80+) · Echo Spot (TECHO5 Spot v1.4.80+) · Echo Dot (TECHO5 Dot v1.0.107+)  
+**Version:** 0.1.4 (Echo Show, Echo Spot); 0.1.5 (Echo Dot) · **By:** HuskerMinion  
 **Links:** [Source](https://github.com/HuskerMinion/techo5-eq) · [Readme](https://github.com/HuskerMinion/techo5-eq#readme)
 
 ## Tools
