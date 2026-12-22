@@ -8,7 +8,7 @@ their authors, and each was looked over before it was listed here.
 **To install one:** open the device's setup page and go to **System > Add-ons**. A device lists only
 the add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 37. Each add-on is shown at its newest version.
+Catalog serial 38. Each add-on is shown at its newest version.
 
 ## Contents
 
@@ -35,8 +35,8 @@ Makes the device a player in Plex apps, so music and films cast from your Plex M
 
 Runs a real browser (Chromium) full screen on the device: YouTube's TV app, and up to five pages of your own.
 
-**Runs on:** Echo Show (TECHO5 v1.6.59+) · Echo Spot (TECHO5 Spot v1.4.59+)  
-**Version:** 0.1.5 · **By:** HuskerMinion  
+**Runs on:** Echo Show (TECHO5 v1.6.78+) · Echo Spot (TECHO5 Spot v1.4.78+)  
+**Version:** 0.1.6 · **By:** HuskerMinion  
 **Links:** [Source](https://github.com/HuskerMinion/techo5-browser) · [Readme](https://github.com/HuskerMinion/techo5-browser#readme)
 
 ### Games (preview)

@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 37,
+  "serial": 38,
   "addons": [
     {
       "id": "techo5-plex",
@@ -784,6 +784,60 @@
             "entities",
             "screen",
             "panel"
+          ],
+          "commands": [
+            "youtube",
+            "open",
+            "back",
+            "close"
+          ],
+          "entities": [
+            "binary_sensor.showing",
+            "sensor.page"
+          ],
+          "icon": "mdi:web"
+        },
+        {
+          "version": "0.1.6",
+          "requires": [
+            "api1",
+            "screen1",
+            "panel1",
+            "videostream1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.78",
+            "spot": "v1.4.78"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.6/techo5-browser-arm",
+              "sha256": "b7591a6afa4b016b3ea06885997a0a7cd5439e6f44da3f529937aea63166ac6a",
+              "size": 9175200
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.6/techo5-browser-arm64",
+              "sha256": "a8b3026f084a100f35b5abfda5355b51495802a197f435ece46a104ca5a321b0",
+              "size": 8716448
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 450,
+          "disk_mb": 750,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.6/addon.json",
+            "sha256": "017599a42d4a1971af3e4153e107b797a6c59124b8fd3c01beb9931303fc9375",
+            "size": 2446
+          },
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "settings",
+            "entities",
+            "screen",
+            "panel",
+            "video.stream"
           ],
           "commands": [
             "youtube",
