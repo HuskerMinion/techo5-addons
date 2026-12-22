@@ -8,7 +8,7 @@ their authors, and each was looked over before it was listed here.
 **To install one:** open the device's setup page and go to **System > Add-ons**. A device lists only
 the add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 38. Each add-on is shown at its newest version.
+Catalog serial 39. Each add-on is shown at its newest version.
 
 ## Contents
 
@@ -156,7 +156,7 @@ Offline 1- and 5-minute touch timers with an optional home face showing local vo
 A green pixel cat on the Show's turn screen that listens, thinks and answers, with the words heard and the reply in speech bubbles.
 
 **Runs on:** Echo Show (TECHO5 v1.6.69+)  
-**Version:** 0.1.0 · **By:** melalj  
+**Version:** 0.1.2 · **By:** melalj  
 **Links:** [Source](https://github.com/melalj/techo5-cat) · [Readme](https://github.com/melalj/techo5-cat#readme)
 
 ## Home and dashboards

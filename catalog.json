@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 38,
+  "serial": 39,
   "addons": [
     {
       "id": "techo5-plex",
@@ -2844,6 +2844,55 @@
           "manifest": {
             "url": "https://github.com/melalj/techo5-cat/releases/download/v0.1.0/addon.json",
             "sha256": "04a9785c06b62d6c9606bd8647d68be3a5f37e461bd78f04e68ea9e22121900e",
+            "size": 325
+          },
+          "drawer": false,
+          "looks": true,
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "screen",
+            "screen.full",
+            "turn.style",
+            "voice.events",
+            "voice.transcripts"
+          ],
+          "commands": [
+            "show"
+          ]
+        },
+        {
+          "version": "0.1.2",
+          "requires": [
+            "api1",
+            "screen1",
+            "voice1",
+            "turn1",
+            "page1",
+            "look1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.69"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/melalj/techo5-cat/releases/download/v0.1.2/techo5-cat-arm",
+              "sha256": "df1b800670d2ba51405ce17ab6d6aaeafb6b5cf1d4ef828e0a1d1e93f5a8af7a",
+              "size": 3866784
+            },
+            "arm64": {
+              "url": "https://github.com/melalj/techo5-cat/releases/download/v0.1.2/techo5-cat-arm64",
+              "sha256": "92eb8b768cfa20db6a18f7bc89da2907c76aa16d94b669970f9956a7eff08119",
+              "size": 3801248
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 30,
+          "disk_mb": 4,
+          "manifest": {
+            "url": "https://github.com/melalj/techo5-cat/releases/download/v0.1.2/addon.json",
+            "sha256": "c4f3a4829a661a49baa08c42082548513fb8de2cfc4495dda6107947fb7dcbd4",
             "size": 325
           },
           "drawer": false,
