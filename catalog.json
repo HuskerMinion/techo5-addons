@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 40,
+  "serial": 41,
   "addons": [
     {
       "id": "techo5-plex",
@@ -3086,6 +3086,76 @@
           ],
           "commands": [
             "message",
+            "info",
+            "info_clear",
+            "music",
+            "dismiss"
+          ],
+          "entities": [
+            "switch.display",
+            "text.quick_text"
+          ],
+          "looks": true,
+          "icon": "mdi:led-strip-variant"
+        },
+        {
+          "version": "0.2.0",
+          "requires": [
+            "api1",
+            "screen1",
+            "page1",
+            "look1",
+            "look2",
+            "text1",
+            "weather1",
+            "radio1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.86"
+          },
+          "boards": [
+            "cronos",
+            "checkers",
+            "crown",
+            "athena"
+          ],
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-pixel/releases/download/v0.2.0/techo5-pixel-arm",
+              "sha256": "984fb400aae7456b0000d201e3af0cc744154b394a1c352930771e8d851202de",
+              "size": 4587680
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-pixel/releases/download/v0.2.0/techo5-pixel-arm64",
+              "sha256": "0483797be4a23b620cc4ea9c48b67a3af2ec6d9a97d9d30253f91a764a02dc0b",
+              "size": 4456608
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 24,
+          "disk_mb": 5,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-pixel/releases/download/v0.2.0/addon.json",
+            "sha256": "afb5baa4718b4e368057b2e5fdc3f72e6fc770792d014cb1a94ec707219cc8b8",
+            "size": 3041
+          },
+          "api": 1,
+          "capabilities": [
+            "entities",
+            "commands",
+            "settings",
+            "screen",
+            "screen.full",
+            "weather.read",
+            "radio.control"
+          ],
+          "commands": [
+            "message",
+            "pin",
+            "screen",
+            "screen_clear",
+            "indicator",
             "info",
             "info_clear",
             "music",
