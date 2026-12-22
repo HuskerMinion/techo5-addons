@@ -43,6 +43,8 @@ Echo Show v1.6.63+ · version 0.2.1 by HuskerMinion · [Source](https://github.c
 
 ### Radio
 
+<a href="https://github.com/HuskerMinion/techo5-radio#readme"><img src="previews/techo5-radio.png" width="240" alt="Radio"></a>
+
 A radio as the home screen: a rendered dial, push-button, jukebox or treehouse radio, or one of your own, playing your stations with a tap.
 
 Echo Show v1.6.79+ and Echo Spot v1.4.79+ · version 0.2.0 by HuskerMinion · [Source](https://github.com/HuskerMinion/techo5-radio) · [Readme](https://github.com/HuskerMinion/techo5-radio#readme)
@@ -105,6 +107,8 @@ Echo Show v1.6.63+ · version 0.2.0 by bitvive · [Source](https://github.com/bi
 
 ### Harbor
 
+<a href="https://github.com/HuskerMinion/techo5-skin-harbor#readme"><img src="previews/techo5-skin-harbor.png" width="240" alt="Harbor"></a>
+
 A screen skin: slate water at dusk behind the screen and frosted cards like wet stone with a brass edge. The sample for add-on skins.
 
 Echo Show v1.6.67+ · version 0.1.0 by HuskerMinion · [Source](https://github.com/HuskerMinion/techo5-skin-harbor) · [Readme](https://github.com/HuskerMinion/techo5-skin-harbor#readme)
@@ -117,11 +121,15 @@ Echo Dot v1.0.100+ · version 0.2.0 by Binaryman1979 · [Source](https://github.
 
 ### Jarvis HUD
 
+<a href="https://github.com/kewe87/techo5-jarvis#readme"><img src="previews/techo5-jarvis.png" width="240" alt="Jarvis HUD"></a>
+
 A heads-up display look for the Shows: the Jarvis skin, and a turn screen with a ring that listens, thinks and answers.
 
 Echo Show v1.6.67+ · version 0.2.0 by kewe87 · [Source](https://github.com/kewe87/techo5-jarvis) · [Readme](https://github.com/kewe87/techo5-jarvis#readme)
 
 ### Echo offline face + touch timers
+
+<a href="https://github.com/rich91080/echo-offline-timer#readme"><img src="previews/echo-offline-timer.png" width="240" alt="Echo offline face + touch timers"></a>
 
 Offline 1- and 5-minute touch timers with an optional home face showing local voice phases only.
 

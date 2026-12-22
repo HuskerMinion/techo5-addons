@@ -16,7 +16,8 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATALOG = os.path.join(HERE, "catalog.json")
 PAGE = os.path.join(HERE, "docs", "add-ons.md")
 # A preview picture for an add-on: docs/previews/<id>.png, 320 x 200, made from a picture in the
-# author's README (scaled to fit, padded dark). Shown small above the summary when it exists.
+# author's README (scaled to fit, padded dark), or a screenshot of it on a Show 8 until the author has
+# one. Shown small above the summary when it exists.
 PREVIEWS = os.path.join(HERE, "docs", "previews")
 PREVIEW_WIDTH = 240
 
