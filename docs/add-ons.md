@@ -8,14 +8,14 @@ their authors, and each was looked over before it was listed here.
 **To install one:** open the device's setup page and go to **System > Add-ons**. A device lists only
 the add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 36. Each add-on is shown at its newest version.
+Catalog serial 37. Each add-on is shown at its newest version.
 
 ## Contents
 
 - [Music and media](#music-and-media) (5)
 - [Voice and assistants](#voice-and-assistants) (2)
 - [Screen looks (skins, turn animations, faces)](#screen-looks-skins-turn-animations-faces) (9)
-- [Home and dashboards](#home-and-dashboards) (3)
+- [Home and dashboards](#home-and-dashboards) (4)
 - [Sound](#sound) (1)
 - [Tools](#tools) (1)
 
@@ -186,6 +186,14 @@ OpenTodo's Today, Inbox and projects on a page of their own, with a Done button 
 **Runs on:** Echo Show (TECHO5 v1.6.67+)  
 **Version:** 0.2.0 · **By:** tioan  
 **Links:** [Source](https://github.com/tioan/techo5-opentodo) · [Readme](https://github.com/tioan/techo5-opentodo#readme)
+
+### Pixel Display
+
+Turns the screen into a glowing LED pixel display: a big pixel clock with the weather, an information screen, what's playing, and messages from Home Assistant, rotating on their own.
+
+**Runs on:** Echo Show (TECHO5 v1.6.86+) · only Show 5 2nd gen, Show 5 1st gen, Show 8 1st gen, Show 8 2nd gen  
+**Version:** 0.1.7 · **By:** HuskerMinion  
+**Links:** [Source](https://github.com/HuskerMinion/techo5-pixel) · [Readme](https://github.com/HuskerMinion/techo5-pixel#readme)
 
 ## Sound
 

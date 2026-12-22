@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 36,
+  "serial": 37,
   "addons": [
     {
       "id": "techo5-plex",
@@ -2881,6 +2881,82 @@
             "button.restart"
           ],
           "place": "playback"
+        }
+      ]
+    },
+    {
+      "id": "techo5-pixel",
+      "name": "Pixel Display",
+      "author": "HuskerMinion",
+      "summary": "Turns the screen into a glowing LED pixel display: a big pixel clock with the weather, an information screen, what's playing, and messages from Home Assistant, rotating on their own.",
+      "repo": "https://github.com/HuskerMinion/techo5-pixel",
+      "page": "https://github.com/HuskerMinion/techo5-pixel#readme",
+      "versions": [
+        {
+          "version": "0.1.7",
+          "requires": [
+            "api1",
+            "screen1",
+            "page1",
+            "look1",
+            "look2",
+            "text1",
+            "weather1",
+            "radio1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.86"
+          },
+          "boards": [
+            "cronos",
+            "checkers",
+            "crown",
+            "athena"
+          ],
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-pixel/releases/download/v0.1.7/techo5-pixel-arm",
+              "sha256": "a744497d58b049eb1fba60bce8cfec69a79b208a0a9faa79dcc31e281ba34e98",
+              "size": 4456608
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-pixel/releases/download/v0.1.7/techo5-pixel-arm64",
+              "sha256": "82e83742a69e5e312e54f854473124d0a906b395708568fe78dc02ce49adbd6e",
+              "size": 4391072
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 24,
+          "disk_mb": 5,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-pixel/releases/download/v0.1.7/addon.json",
+            "sha256": "7694a0e306e58569bafc16d4d46b154070a1826eb8cf10d4f4ee06876c5010c6",
+            "size": 1948
+          },
+          "api": 1,
+          "capabilities": [
+            "entities",
+            "commands",
+            "settings",
+            "screen",
+            "screen.full",
+            "weather.read",
+            "radio.control"
+          ],
+          "commands": [
+            "message",
+            "info",
+            "info_clear",
+            "music",
+            "dismiss"
+          ],
+          "entities": [
+            "switch.display",
+            "text.quick_text"
+          ],
+          "looks": true,
+          "icon": "mdi:led-strip-variant"
         }
       ]
     }
