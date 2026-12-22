@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 39,
+  "serial": 40,
   "addons": [
     {
       "id": "techo5-plex",
@@ -2680,6 +2680,43 @@
             "voice.events"
           ],
           "looks": true
+        },
+        {
+          "version": "0.4.0",
+          "requires": [
+            "api1",
+            "screen1",
+            "voice1",
+            "face1",
+            "look1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.76"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/rich91080/echo-offline-timer/releases/download/v0.4.0/echo-offline-timer-arm",
+              "sha256": "0bb8f905ec7941e3e3827e95e77536731b6066efc19230332437938de6162ec3",
+              "size": 5567458
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 32,
+          "disk_mb": 6,
+          "manifest": {
+            "url": "https://github.com/rich91080/echo-offline-timer/releases/download/v0.4.0/addon.json",
+            "sha256": "62952016485295f20ace63f440e100a3d61a14dab9fa2328bee8506f594b0270",
+            "size": 211
+          },
+          "api": 1,
+          "capabilities": [
+            "screen",
+            "screen.face",
+            "timers",
+            "voice.events"
+          ],
+          "looks": true
         }
       ]
     },
@@ -3060,6 +3097,53 @@
           ],
           "looks": true,
           "icon": "mdi:led-strip-variant"
+        }
+      ]
+    },
+    {
+      "id": "techo5-turn-nova",
+      "name": "Nova ring",
+      "author": "Pelikan83",
+      "summary": "A turn screen look for the Echo Shows and the Spot: a neon ring, cyan while listening, violet while thinking, green while replying.",
+      "repo": "https://github.com/Pelikan83/techo5-turn-nova",
+      "page": "https://github.com/Pelikan83/techo5-turn-nova#readme",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "requires": [
+            "api1",
+            "turn1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.63",
+            "spot": "v1.4.63"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/Pelikan83/techo5-turn-nova/releases/download/v0.1.1/techo5-turn-nova-arm",
+              "sha256": "b9603bee1639c2de6540a2737523a0f43d0f01a2cd42f3037631edab0ff1207f",
+              "size": 8192160
+            },
+            "arm64": {
+              "url": "https://github.com/Pelikan83/techo5-turn-nova/releases/download/v0.1.1/techo5-turn-nova-arm64",
+              "sha256": "e0ce682bd16f2013c15c8d5d3608dfe1b87a84d6c643911458d0e5a7d367cf09",
+              "size": 8126624
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 16,
+          "disk_mb": 12,
+          "manifest": {
+            "url": "https://github.com/Pelikan83/techo5-turn-nova/releases/download/v0.1.1/addon.json",
+            "sha256": "966f7f5030b37f42e1b9e768a22d3111de3c9938ad4d2d0cc1dc27968e4c8063",
+            "size": 730
+          },
+          "api": 1,
+          "capabilities": [
+            "turn.style",
+            "settings"
+          ]
         }
       ]
     }

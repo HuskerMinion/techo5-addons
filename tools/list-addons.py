@@ -64,6 +64,7 @@ GROUP_OF = {
     "techo5-mealie": "Home and dashboards",
     "techo5-opentodo": "Home and dashboards",
     "echo-offline-timer": "Screen looks (skins, turn animations, faces)",
+    "techo5-turn-nova": "Screen looks (skins, turn animations, faces)",
     "techo5-eq": "Sound",
     "techo5-netbird": "Tools",
 }

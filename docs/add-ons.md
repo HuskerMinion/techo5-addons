@@ -8,13 +8,13 @@ keep them, and we look over each one before it's listed here.
 To install one, open the device's setup page and go to System > Add-ons. A device lists only the
 add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 39. Each add-on is shown at its newest version.
+Catalog serial 40. Each add-on is shown at its newest version.
 
 ## Contents
 
 - [Music and media](#music-and-media) (5)
 - [Voice and assistants](#voice-and-assistants) (2)
-- [Screen looks (skins, turn animations, faces)](#screen-looks-skins-turn-animations-faces) (9)
+- [Screen looks (skins, turn animations, faces)](#screen-looks-skins-turn-animations-faces) (10)
 - [Home and dashboards](#home-and-dashboards) (4)
 - [Sound](#sound) (1)
 - [Tools](#tools) (1)
@@ -133,13 +133,19 @@ Echo Show v1.6.67+ · version 0.2.0 by kewe87 · [Source](https://github.com/kew
 
 Offline 1- and 5-minute touch timers with an optional home face showing local voice phases only.
 
-Echo Show v1.6.76+ · version 0.3.0 by rich91080 · [Source](https://github.com/rich91080/echo-offline-timer) · [Readme](https://github.com/rich91080/echo-offline-timer#readme)
+Echo Show v1.6.76+ · version 0.4.0 by rich91080 · [Source](https://github.com/rich91080/echo-offline-timer) · [Readme](https://github.com/rich91080/echo-offline-timer#readme)
 
 ### Cat
 
 A green pixel cat on the Show's turn screen that listens, thinks and answers, with the words heard and the reply in speech bubbles.
 
 Echo Show v1.6.69+ · version 0.1.2 by melalj · [Source](https://github.com/melalj/techo5-cat) · [Readme](https://github.com/melalj/techo5-cat#readme)
+
+### Nova ring
+
+A turn screen look for the Echo Shows and the Spot: a neon ring, cyan while listening, violet while thinking, green while replying.
+
+Echo Show v1.6.63+ and Echo Spot v1.4.63+ · version 0.1.1 by Pelikan83 · [Source](https://github.com/Pelikan83/techo5-turn-nova) · [Readme](https://github.com/Pelikan83/techo5-turn-nova#readme)
 
 ## Home and dashboards
 
