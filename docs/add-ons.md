@@ -8,7 +8,7 @@ keep them, and we look over each one before it's listed here.
 To install one, open the device's setup page and go to System > Add-ons. A device lists only the
 add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 46. Each add-on is shown at its newest version.
+Catalog serial 47. Each add-on is shown at its newest version.
 
 ## Contents
 
@@ -17,7 +17,7 @@ Catalog serial 46. Each add-on is shown at its newest version.
 - [Screen looks (skins, turn animations, faces)](#screen-looks-skins-turn-animations-faces) (10)
 - [Home and dashboards](#home-and-dashboards) (4)
 - [Sound](#sound) (1)
-- [Tools](#tools) (1)
+- [Tools](#tools) (2)
 
 ## Music and media
 
@@ -202,5 +202,11 @@ Networking and other helpers.
 Puts the device on your NetBird mesh, with NetBird's own client, so you reach it from anywhere on your network.
 
 Echo Show v1.6.53+ and Echo Spot v1.4.53+, only on the Show 5 2nd gen, Show 5 1st gen, Show 8 1st gen, Show 8 2nd gen, Echo Spot · version 0.3.0 by tioan · [Source](https://github.com/tioan/techo5-netbird) · [Readme](https://github.com/tioan/techo5-netbird#readme)
+
+### Media keys
+
+Frees the action button's presses for Home Assistant, for example as play/pause, next and previous track.
+
+Echo Dot v1.0.114+, only on the biscuit, radar, donut, cupcake, brownie, cannoli, laser, crumpet · version 1.0.0 by rhd944dot1 · [Source](https://github.com/rhd944dot1/techo5-mediakeys) · [Readme](https://github.com/rhd944dot1/techo5-mediakeys#readme)
 
 How an add-on gets listed: [the README](../README.md#for-authors-getting-an-add-on-listed).

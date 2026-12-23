@@ -67,6 +67,7 @@ GROUP_OF = {
     "techo5-turn-nova": "Screen looks (skins, turn animations, faces)",
     "techo5-eq": "Sound",
     "techo5-netbird": "Tools",
+    "techo5-mediakeys": "Tools",
 }
 
 

@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 46,
+  "serial": 47,
   "addons": [
     {
       "id": "techo5-plex",
@@ -3554,6 +3554,72 @@
           "capabilities": [
             "turn.style",
             "settings"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "techo5-mediakeys",
+      "name": "Media keys",
+      "author": "rhd944dot1",
+      "summary": "Frees the action button's presses for Home Assistant, for example as play/pause, next and previous track.",
+      "repo": "https://github.com/rhd944dot1/techo5-mediakeys",
+      "page": "https://github.com/rhd944dot1/techo5-mediakeys#readme",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "requires": [
+            "api1",
+            "claim1",
+            "category1",
+            "boards2",
+            "boards3",
+            "boards4"
+          ],
+          "min_techo5": {
+            "dot": "v1.0.114"
+          },
+          "boards": [
+            "biscuit",
+            "radar",
+            "donut",
+            "cupcake",
+            "brownie",
+            "cannoli",
+            "laser",
+            "crumpet"
+          ],
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/rhd944dot1/techo5-mediakeys/releases/download/v1.0.0/techo5-mediakeys-arm",
+              "sha256": "c9913a5b69d421131a9c993a4c5c90ded5dcb4e9c7be9d0a691a65ac434414cb",
+              "size": 3670176
+            },
+            "arm64": {
+              "url": "https://github.com/rhd944dot1/techo5-mediakeys/releases/download/v1.0.0/techo5-mediakeys-arm64",
+              "sha256": "02f4cff96209abff98b9c2c17941918a3dc190c4f9a308be081f6ed8aa39f7cd",
+              "size": 3539104
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 16,
+          "disk_mb": 8,
+          "manifest": {
+            "url": "https://github.com/rhd944dot1/techo5-mediakeys/releases/download/v1.0.0/addon.json",
+            "sha256": "fe29105882c36648a6355494c9a2b7d996346b726e401ef1013efef2573a45de",
+            "size": 1164
+          },
+          "api": 1,
+          "capabilities": [
+            "buttons.claim",
+            "entities"
+          ],
+          "entities": [
+            "select.single_press",
+            "select.double_press",
+            "select.triple_press",
+            "select.hold"
           ]
         }
       ]
