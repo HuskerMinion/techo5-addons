@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 41,
+  "serial": 42,
   "addons": [
     {
       "id": "techo5-plex",
@@ -3147,6 +3147,78 @@
             "settings",
             "screen",
             "screen.full",
+            "weather.read",
+            "radio.control"
+          ],
+          "commands": [
+            "message",
+            "pin",
+            "screen",
+            "screen_clear",
+            "indicator",
+            "info",
+            "info_clear",
+            "music",
+            "dismiss"
+          ],
+          "entities": [
+            "switch.display",
+            "text.quick_text"
+          ],
+          "looks": true,
+          "icon": "mdi:led-strip-variant"
+        },
+        {
+          "version": "0.3.0",
+          "requires": [
+            "api1",
+            "screen1",
+            "page1",
+            "face1",
+            "look1",
+            "look2",
+            "text1",
+            "weather1",
+            "radio1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.86"
+          },
+          "boards": [
+            "cronos",
+            "checkers",
+            "crown",
+            "athena"
+          ],
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-pixel/releases/download/v0.3.0/techo5-pixel-arm",
+              "sha256": "3ce701a81a1f7db6a4a0d6bf1bec3374251bd916dce8eccf6a28da30e95c4360",
+              "size": 4456608
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-pixel/releases/download/v0.3.0/techo5-pixel-arm64",
+              "sha256": "0f5c3bf2dbd622908ce3d92e05175d71d8b3b31d63215cee4b4350967587ac58",
+              "size": 4391072
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 24,
+          "disk_mb": 5,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-pixel/releases/download/v0.3.0/addon.json",
+            "sha256": "99d10dc376f96ff40db440a995271fdc8e0c488794471d3dfeabc1a15acdeef6",
+            "size": 3222
+          },
+          "api": 1,
+          "capabilities": [
+            "entities",
+            "commands",
+            "settings",
+            "screen",
+            "screen.full",
+            "screen.face",
             "weather.read",
             "radio.control"
           ],
