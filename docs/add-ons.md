@@ -8,7 +8,7 @@ keep them, and we look over each one before it's listed here.
 To install one, open the device's setup page and go to System > Add-ons. A device lists only the
 add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 43. Each add-on is shown at its newest version.
+Catalog serial 44. Each add-on is shown at its newest version.
 
 ## Contents
 
@@ -181,7 +181,7 @@ Echo Show v1.6.67+ · version 0.2.0 by tioan · [Source](https://github.com/tioa
 
 Turns the screen into a glowing LED pixel display: a big pixel clock with the weather, an information screen, what's playing, and messages from Home Assistant, rotating on their own.
 
-Echo Show v1.6.86+, only on the Show 5 2nd gen, Show 5 1st gen, Show 8 1st gen, Show 8 2nd gen · version 0.3.0 by HuskerMinion · [Source](https://github.com/HuskerMinion/techo5-pixel) · [Readme](https://github.com/HuskerMinion/techo5-pixel#readme)
+Echo Show v1.6.86+, only on the Show 5 2nd gen, Show 5 1st gen, Show 8 1st gen, Show 8 2nd gen · version 0.4.0 by HuskerMinion · [Source](https://github.com/HuskerMinion/techo5-pixel) · [Readme](https://github.com/HuskerMinion/techo5-pixel#readme)
 
 ## Sound
 

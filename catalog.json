@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 43,
+  "serial": 44,
   "addons": [
     {
       "id": "techo5-plex",
@@ -3301,6 +3301,79 @@
             "info_clear",
             "music",
             "dismiss"
+          ],
+          "entities": [
+            "switch.display",
+            "text.quick_text"
+          ],
+          "looks": true,
+          "icon": "mdi:led-strip-variant"
+        },
+        {
+          "version": "0.4.0",
+          "requires": [
+            "api1",
+            "screen1",
+            "page1",
+            "face1",
+            "look1",
+            "look2",
+            "text1",
+            "weather1",
+            "radio1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.86"
+          },
+          "boards": [
+            "cronos",
+            "checkers",
+            "crown",
+            "athena"
+          ],
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-pixel/releases/download/v0.4.0/techo5-pixel-arm",
+              "sha256": "684eac9b266e9e57b111ffb372192527647e12fbce761fd26c875b55075c2dd7",
+              "size": 4456608
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-pixel/releases/download/v0.4.0/techo5-pixel-arm64",
+              "sha256": "5772b75936a33fd3d83c8e7bfbb45e6eae38f4116626b549f1fa8b5068298914",
+              "size": 4456608
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 24,
+          "disk_mb": 5,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-pixel/releases/download/v0.4.0/addon.json",
+            "sha256": "46c54c524df5c1f95743ed4ff5d669b5499d9e0afa07883c4e89be688568dc6b",
+            "size": 3368
+          },
+          "api": 1,
+          "capabilities": [
+            "entities",
+            "commands",
+            "settings",
+            "screen",
+            "screen.full",
+            "screen.face",
+            "weather.read",
+            "radio.control"
+          ],
+          "commands": [
+            "message",
+            "pin",
+            "screen",
+            "screen_clear",
+            "indicator",
+            "info",
+            "info_clear",
+            "music",
+            "dismiss",
+            "icon"
           ],
           "entities": [
             "switch.display",
