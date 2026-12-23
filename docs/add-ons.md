@@ -8,7 +8,7 @@ keep them, and we look over each one before it's listed here.
 To install one, open the device's setup page and go to System > Add-ons. A device lists only the
 add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 44. Each add-on is shown at its newest version.
+Catalog serial 45. Each add-on is shown at its newest version.
 
 ## Contents
 
@@ -33,7 +33,7 @@ Echo Show v1.6.57+, Echo Spot v1.4.57+ and Echo Dot v1.0.84+ · version 0.4.2 by
 
 Runs a real browser (Chromium) full screen on the device: YouTube's TV app, and up to five pages of your own.
 
-Echo Show v1.6.78+ and Echo Spot v1.4.78+ · version 0.1.6 by HuskerMinion · [Source](https://github.com/HuskerMinion/techo5-browser) · [Readme](https://github.com/HuskerMinion/techo5-browser#readme)
+Echo Show v1.6.78+ and Echo Spot v1.4.78+ · version 0.1.7 by HuskerMinion · [Source](https://github.com/HuskerMinion/techo5-browser) · [Readme](https://github.com/HuskerMinion/techo5-browser#readme)
 
 ### Games (preview)
 

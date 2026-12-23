@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 44,
+  "serial": 45,
   "addons": [
     {
       "id": "techo5-plex",
@@ -897,6 +897,60 @@
           "manifest": {
             "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.6/addon.json",
             "sha256": "017599a42d4a1971af3e4153e107b797a6c59124b8fd3c01beb9931303fc9375",
+            "size": 2446
+          },
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "settings",
+            "entities",
+            "screen",
+            "panel",
+            "video.stream"
+          ],
+          "commands": [
+            "youtube",
+            "open",
+            "back",
+            "close"
+          ],
+          "entities": [
+            "binary_sensor.showing",
+            "sensor.page"
+          ],
+          "icon": "mdi:web"
+        },
+        {
+          "version": "0.1.7",
+          "requires": [
+            "api1",
+            "screen1",
+            "panel1",
+            "videostream1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.78",
+            "spot": "v1.4.78"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.7/techo5-browser-arm",
+              "sha256": "f60f6a43e58486567dd1fa6b555cb9a9d7df6b7e21990954cd9cfc2433f7da07",
+              "size": 9175200
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.7/techo5-browser-arm64",
+              "sha256": "0807a70a035fab1455e367080181d0f4a34da71299a7264b4e8109983a64e11e",
+              "size": 8716448
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 450,
+          "disk_mb": 750,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-browser/releases/download/v0.1.7/addon.json",
+            "sha256": "37c23cf9ec094a9477e5abb7e7a1886e9aa92552c16b11ce7e41d3ae19752638",
             "size": 2446
           },
           "api": 1,
