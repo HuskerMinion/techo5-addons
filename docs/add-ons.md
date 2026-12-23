@@ -8,7 +8,7 @@ keep them, and we look over each one before it's listed here.
 To install one, open the device's setup page and go to System > Add-ons. A device lists only the
 add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 42. Each add-on is shown at its newest version.
+Catalog serial 43. Each add-on is shown at its newest version.
 
 ## Contents
 
@@ -27,7 +27,7 @@ Music, video, browsing and games.
 
 Makes the device a player in Plex apps, so music and films cast from your Plex Media Server play on it.
 
-Echo Show v1.6.57+, Echo Spot v1.4.57+ and Echo Dot v1.0.84+ · version 0.4.1 by HuskerMinion and kevin909867 · [Source](https://github.com/HuskerMinion/techo5-plex) · [Readme](https://github.com/HuskerMinion/techo5-plex#readme)
+Echo Show v1.6.57+, Echo Spot v1.4.57+ and Echo Dot v1.0.84+ · version 0.4.2 by HuskerMinion and kevin909867 · [Source](https://github.com/HuskerMinion/techo5-plex) · [Readme](https://github.com/HuskerMinion/techo5-plex#readme)
 
 ### Browser
 

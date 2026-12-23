@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 42,
+  "serial": 43,
   "addons": [
     {
       "id": "techo5-plex",
@@ -271,6 +271,75 @@
           "manifest": {
             "url": "https://github.com/HuskerMinion/techo5-plex/releases/download/v0.4.1/addon.json",
             "sha256": "7c101f97b8b053dec8c286bd7a9fb9e26a76bd5cefc3075ae5e325d505ded0a4",
+            "size": 1405
+          },
+          "requires": [
+            "api1"
+          ],
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "media",
+            "entities"
+          ],
+          "commands": [
+            "play",
+            "play_episode",
+            "pause",
+            "resume",
+            "stop",
+            "next_episode",
+            "restart",
+            "choose"
+          ],
+          "entities": [
+            "binary_sensor.asking",
+            "binary_sensor.paused"
+          ]
+        },
+        {
+          "version": "0.4.2",
+          "min_techo5": {
+            "show": "v1.6.57",
+            "spot": "v1.4.57",
+            "dot": "v1.0.84"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-plex/releases/download/v0.4.2/techo5-plex-arm",
+              "sha256": "fed604c53519f836f1a31fb6d9370378addaacc5542085e5f571e44b1d1a5d10",
+              "size": 10485920
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-plex/releases/download/v0.4.2/techo5-plex-arm64",
+              "sha256": "af9a16226f739b21e9aa490943919f90e39f3e49b23b62391742db03d557be22",
+              "size": 10027168
+            }
+          },
+          "ports": [
+            {
+              "proto": "tcp",
+              "port": 32500,
+              "why": "Plex apps control the player"
+            },
+            {
+              "proto": "tcp",
+              "port": 32501,
+              "why": "its link page"
+            },
+            {
+              "proto": "udp",
+              "from": 32410,
+              "to": 32414,
+              "why": "Plex finds players"
+            }
+          ],
+          "root": false,
+          "memory_mb": 40,
+          "disk_mb": 12,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-plex/releases/download/v0.4.2/addon.json",
+            "sha256": "9aac3c42ea1338cbdc27a4d78b3711fb6516ad124dbf4a28788133a1e999b04d",
             "size": 1405
           },
           "requires": [
