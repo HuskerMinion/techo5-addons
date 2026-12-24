@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 47,
+  "serial": 48,
   "addons": [
     {
       "id": "techo5-plex",
@@ -1432,7 +1432,7 @@
       "id": "techo5-vass",
       "name": "Video Assistant Picker",
       "author": "adocampo",
-      "summary": "A vass search that could be several videos goes on the screen as a list, and a tap plays the one chosen.",
+      "summary": "A vass search that could be several videos goes on the screen as a list, and a tap plays the one chosen. Its home list can load posters from other sites, such as TMDB, and those sites see your home's internet address.",
       "repo": "https://github.com/adocampo/techo5-vass",
       "page": "https://github.com/adocampo/techo5-vass#readme",
       "versions": [
@@ -1615,6 +1615,55 @@
             "channels",
             "cont",
             "set_config"
+          ]
+        },
+        {
+          "version": "0.1.6",
+          "requires": [
+            "api1",
+            "screen1",
+            "page1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.65",
+            "spot": "v1.4.65"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/adocampo/techo5-vass/releases/download/v0.1.6/techo5-vass-arm",
+              "sha256": "24714068b1fea2b3dbcb1b42f57afac93a98eeff643cb7da7a3c6ffbc943f93d",
+              "size": 7405728
+            },
+            "arm64": {
+              "url": "https://github.com/adocampo/techo5-vass/releases/download/v0.1.6/techo5-vass-arm64",
+              "sha256": "62b8caf9abfd1af1ec8470edc4d03d375a876c765ff139bd6e1ff6ccff38c8e6",
+              "size": 6946976
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 25,
+          "disk_mb": 4,
+          "manifest": {
+            "url": "https://github.com/adocampo/techo5-vass/releases/download/v0.1.6/addon.json",
+            "sha256": "36711f26ebb77ed13a52a65709e66195c0c4a8ca2626e4164be5ff5979eb5f98",
+            "size": 1365
+          },
+          "drawer": false,
+          "api": 1,
+          "capabilities": [
+            "commands",
+            "settings",
+            "screen",
+            "screen.full",
+            "keepawake"
+          ],
+          "commands": [
+            "pick",
+            "channels",
+            "cont",
+            "set_config",
+            "home"
           ]
         }
       ]

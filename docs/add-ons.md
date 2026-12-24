@@ -8,7 +8,7 @@ keep them, and we look over each one before it's listed here.
 To install one, open the device's setup page and go to System > Add-ons. A device lists only the
 add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 47. Each add-on is shown at its newest version.
+Catalog serial 48. Each add-on is shown at its newest version.
 
 ## Contents
 
@@ -61,9 +61,9 @@ Add-ons that work with voice searches and assistants.
 
 ### Video Assistant Picker
 
-A vass search that could be several videos goes on the screen as a list, and a tap plays the one chosen.
+A vass search that could be several videos goes on the screen as a list, and a tap plays the one chosen. Its home list can load posters from other sites, such as TMDB, and those sites see your home's internet address.
 
-Echo Show v1.6.65+ and Echo Spot v1.4.65+ · version 0.1.5 by adocampo · [Source](https://github.com/adocampo/techo5-vass) · [Readme](https://github.com/adocampo/techo5-vass#readme)
+Echo Show v1.6.65+ and Echo Spot v1.4.65+ · version 0.1.6 by adocampo · [Source](https://github.com/adocampo/techo5-vass) · [Readme](https://github.com/adocampo/techo5-vass#readme)
 
 ### Mira for TECHO5
 
