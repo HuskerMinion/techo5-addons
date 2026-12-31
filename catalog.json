@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 48,
+  "serial": 49,
   "addons": [
     {
       "id": "techo5-plex",
@@ -3527,6 +3527,79 @@
             "url": "https://github.com/HuskerMinion/techo5-pixel/releases/download/v0.5.0/addon.json",
             "sha256": "adc5ad720a7ab436340e7efd5f9cb663f1b357ac1621d4ce9c67c9791596647c",
             "size": 3481
+          },
+          "api": 1,
+          "capabilities": [
+            "entities",
+            "commands",
+            "settings",
+            "screen",
+            "screen.full",
+            "screen.face",
+            "weather.read",
+            "radio.control"
+          ],
+          "commands": [
+            "message",
+            "pin",
+            "screen",
+            "screen_clear",
+            "indicator",
+            "info",
+            "info_clear",
+            "music",
+            "dismiss",
+            "icon"
+          ],
+          "entities": [
+            "switch.display",
+            "text.quick_text"
+          ],
+          "looks": true,
+          "icon": "mdi:led-strip-variant"
+        },
+        {
+          "version": "0.6.0",
+          "requires": [
+            "api1",
+            "screen1",
+            "page1",
+            "face1",
+            "look1",
+            "look2",
+            "text1",
+            "weather1",
+            "radio1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.86"
+          },
+          "boards": [
+            "cronos",
+            "checkers",
+            "crown",
+            "athena"
+          ],
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/HuskerMinion/techo5-pixel/releases/download/v0.6.0/techo5-pixel-arm",
+              "sha256": "9dc7e3fdf63b6cf6803482da14c881bbdb5eae7fa9c0fb95efcfbc3085b321d7",
+              "size": 4587680
+            },
+            "arm64": {
+              "url": "https://github.com/HuskerMinion/techo5-pixel/releases/download/v0.6.0/techo5-pixel-arm64",
+              "sha256": "d314037f5f12ffd7a3caa292c666c4a25fa06fbd5a08536807aaf4c757580329",
+              "size": 4522144
+            }
+          },
+          "ports": [],
+          "root": false,
+          "memory_mb": 24,
+          "disk_mb": 5,
+          "manifest": {
+            "url": "https://github.com/HuskerMinion/techo5-pixel/releases/download/v0.6.0/addon.json",
+            "sha256": "181e1ca7ff47efd5da67ffee6b808436d52b3aaebc578fb96afda4c9468cb071",
+            "size": 3565
           },
           "api": 1,
           "capabilities": [
