@@ -5,9 +5,12 @@
 # the format 1 catalog.json written from it too, as a device that reads only format 1 reads it.
 name: check
 
+# Pushes to main are checked by pages.yml, which calls this workflow before it deploys.
 on:
   push:
+    branches-ignore: [main]
   pull_request:
+  workflow_call:
 
 permissions:
   contents: read
@@ -41,6 +44,9 @@ jobs:
 
       - name: Check docs/add-ons.md is what catalog.json gives
         run: python3 tools/list-addons.py --check
+
+      - name: Test the catalog web page
+        run: node --test site/catalog.test.js
 
       - name: Check every pinned file and manifest
         run: python3 tools/check-pins.py catalog.json "$RUNNER_TEMP/mkcatalog" "$RUNNER_TEMP/pins"
