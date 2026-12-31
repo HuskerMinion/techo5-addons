@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TECHO5 add-ons</title>
+<style>
+  :root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.4; }
+  body { max-width: 72rem; margin: 0 auto; padding: 1rem; }
+  #list { display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1rem; }
+  article { border: 1px solid #8884; border-radius: 6px; padding: 1rem; }
+  article img { width: 100%; aspect-ratio: 8 / 5; object-fit: contain; background: #111; border-radius: 4px; }
+  h2 { font-size: 1.1rem; margin: 0.5rem 0 0; }
+  .by { margin: 0; opacity: 0.7; font-size: 0.9rem; }
+  ul { padding-left: 1.2rem; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>TECHO5 add-ons</h1>
+<p>Add-ons are extra programs and looks for <a href="https://github.com/HuskerMinion/techo5">TECHO5</a> devices. Install one from the device's setup page, under System &gt; Add-ons.</p>
+<p id="serial">Loading the catalog.</p>
+<main id="list"></main>
+<script src="catalog.js"></script>
+</body>
+</html>
