@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "serial": 50,
+  "serial": 51,
   "addons": [
     {
       "id": "techo5-plex",
@@ -3239,6 +3239,75 @@
             "audio.play",
             "volume.set",
             "device.state"
+          ],
+          "entities": [
+            "switch.player",
+            "sensor.reached",
+            "text.text_server",
+            "text.text_name",
+            "sensor.output_delay",
+            "button.restart"
+          ],
+          "place": "playback"
+        },
+        {
+          "version": "0.7.0",
+          "requires": [
+            "files",
+            "api1",
+            "device1",
+            "volume1",
+            "audio1",
+            "category1",
+            "text1",
+            "place1",
+            "nowplaying1"
+          ],
+          "min_techo5": {
+            "show": "v1.6.88",
+            "spot": "v1.4.88",
+            "dot": "v1.0.115"
+          },
+          "binaries": {
+            "arm": {
+              "url": "https://github.com/gitze/techo5-squeezelite/releases/download/v0.7.0/techo5-squeezelite-arm",
+              "sha256": "d58918502cda4682e29a891b0dc2544bfd4d3b530e2b11522fd349e0c8d96aa3",
+              "size": 4063392
+            }
+          },
+          "files": {
+            "arm": [
+              {
+                "name": "player",
+                "url": "https://github.com/gitze/techo5-squeezelite/releases/download/v0.7.0/player",
+                "sha256": "dc7cc22d5690c6819b73aa630b58519cb8af1697c5211e5f212208d908a4fd9d",
+                "size": 1139476
+              }
+            ]
+          },
+          "ports": [
+            {
+              "proto": "udp",
+              "port": 3484,
+              "why": "The Lyrion server's answer when the player looks for it (no server address set)."
+            }
+          ],
+          "root": false,
+          "memory_mb": 30,
+          "disk_mb": 5,
+          "manifest": {
+            "url": "https://github.com/gitze/techo5-squeezelite/releases/download/v0.7.0/addon.json",
+            "sha256": "9f6b94a0f95b76ff33f526c1afda6579efb80ce4ddff63e67d04514193774863",
+            "size": 1476
+          },
+          "api": 1,
+          "capabilities": [
+            "settings",
+            "entities",
+            "audio.play",
+            "volume.set",
+            "device.state",
+            "nowplaying"
           ],
           "entities": [
             "switch.player",

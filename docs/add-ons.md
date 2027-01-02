@@ -8,7 +8,7 @@ keep them, and we look over each one before it's listed here.
 To install one, open the device's setup page and go to System > Add-ons. A device lists only the
 add-ons its model and TECHO5 version can run, so one below may not show on yours.
 
-Catalog serial 50. Each add-on is shown at its newest version.
+Catalog serial 51. Each add-on is shown at its newest version.
 
 ## Contents
 
@@ -53,7 +53,7 @@ Echo Show v1.6.79+ and Echo Spot v1.4.79+ · version 0.2.0 by HuskerMinion · [S
 
 Turns the device into a Lyrion Music Server player that plays in sync with your other players.
 
-Echo Dot v1.0.107+ · version 0.6.1 by gitze · [Source](https://github.com/gitze/techo5-squeezelite) · [Readme](https://github.com/gitze/techo5-squeezelite#readme)
+Echo Show v1.6.88+, Echo Spot v1.4.88+ and Echo Dot v1.0.115+ · version 0.7.0 by gitze · [Source](https://github.com/gitze/techo5-squeezelite) · [Readme](https://github.com/gitze/techo5-squeezelite#readme)
 
 ## Voice and assistants
 
